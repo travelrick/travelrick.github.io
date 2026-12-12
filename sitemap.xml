@@ -6,11 +6,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://travelrick.github.io/?lang=en"/>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
+      <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://travelrick.github.io/?lang=en</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+      <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://travelrick.github.io/speaking/</loc>
@@ -18,11 +20,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://travelrick.github.io/speaking/?lang=en"/>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+      <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://travelrick.github.io/speaking/?lang=en</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+      <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://travelrick.github.io/about/</loc>
@@ -30,11 +34,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://travelrick.github.io/about/?lang=en"/>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+      <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://travelrick.github.io/about/?lang=en</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+      <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://travelrick.github.io/public-benefit/</loc>
@@ -42,11 +48,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://travelrick.github.io/public-benefit/?lang=en"/>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+      <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://travelrick.github.io/public-benefit/?lang=en</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+      <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://travelrick.github.io/cowrite/</loc>
@@ -54,11 +62,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://travelrick.github.io/cowrite/?lang=en"/>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+      <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://travelrick.github.io/cowrite/?lang=en</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+      <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://travelrick.github.io/books/</loc>
@@ -66,10 +76,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://travelrick.github.io/books/?lang=en"/>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+      <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://travelrick.github.io/books/?lang=en</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+      <lastmod>2026-12-12</lastmod>
   </url>
 </urlset>

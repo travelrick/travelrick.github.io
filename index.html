@@ -85,6 +85,41 @@
       "url": "https://travelrick.github.io/",
       "name": "吳孟霖 Rick Wu｜演講邀約・工程師作家・創新教育講者",
       "mainEntity": { "@id": "https://travelrick.github.io/#rick-wu" }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://travelrick.github.io/#speaking-faq",
+      "url": "https://travelrick.github.io/#ted",
+      "name": "演講邀約常見問題",
+      "inLanguage": "zh-Hant",
+      "about": { "@id": "https://travelrick.github.io/#rick-wu" },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "如何邀約演講？",
+          "acceptedAnswer": { "@type": "Answer", "text": "歡迎來信 rick.wind30@gmail.com，或透過 LINE 官方帳號 @765ekqvw、LinkedIn 聯繫。來信時請附上日期與地點（或線上）、聽眾對象、希望的主題，以及時長與形式，方便依現場調整內容。" }
+        },
+        {
+          "@type": "Question",
+          "name": "演講主題有哪些？",
+          "acceptedAnswer": { "@type": "Answer", "text": "主要有三大主題：創新與累積、寫作與教育創新、職涯與跨界成長，每個主題都可以獨立成一場，也可以依對象調整組合。AI 時代的主軸是持續累積，談持久力、累積力、堅毅、創意與團隊力這五種力。" }
+        },
+        {
+          "@type": "Question",
+          "name": "適合哪些對象？",
+          "acceptedAnswer": { "@type": "Answer", "text": "依主題而定：創新與累積適合企業、研發團隊、EMBA／在職專班與創新論壇；寫作與教育創新適合學校、教師、教育創新單位，以及企業 CSR／ESG 與志工計畫。職涯與跨界成長則適合大學生、高中生、青年職涯活動與新進員工。" }
+        },
+        {
+          "@type": "Question",
+          "name": "演講語言？",
+          "acceptedAnswer": { "@type": "Answer", "text": "演講以中文為主，邀約來信中文、英文都可以。本站備有英文版，供海外朋友先了解演講主題與經歷；如需英文場次，歡迎來信討論。" }
+        },
+        {
+          "@type": "Question",
+          "name": "演講經歷如何？",
+          "acceptedAnswer": { "@type": "Answer", "text": "2005–2025 年累計受邀演講 111 場，邀請單位包括大學、企業、學校與基金會。2015 年在 TEDxTKU 年會發表 18 分鐘演講「累積的力量」，分享如何利用下班時間寫書、參與創辦旅行協會。" }
+        }
+      ]
     }
   ]
 }
@@ -505,6 +540,16 @@
       .invite-list { margin: 10px 0 0; padding-left: 1.2em; color: var(--ink-soft); font-size: .93rem; }
       .invite-list li { margin-bottom: 5px; }
       .speak-cta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+      .geo-def { color: var(--ink-soft); font-size: .98rem; line-height: 1.75; margin: 0 0 14px; max-width: 34em; }
+      .geo-def-sec { color: var(--ink); font-weight: 500; margin: 6px 0 10px 50px; max-width: 46em; }
+      @media (max-width: 640px) { .geo-def-sec { margin-left: 0; } }
+      .faq { padding: 6px 28px; }
+      .faq dl { margin: 0; }
+      .faq-item { padding: 18px 0; border-top: 1px solid var(--line); }
+      .faq-item:first-child { border-top: 0; }
+      .faq dt { font-family: "Noto Serif TC", serif; font-weight: 900; font-size: 1.02rem; margin: 0 0 6px; }
+      .faq dd { margin: 0; color: var(--ink-soft); font-size: .95rem; max-width: 52em; overflow-wrap: anywhere; }
+      @media (max-width: 640px) { .faq { padding: 2px 20px; } .faq-item { padding: 16px 0; } }
 
       /* ---------- links / next ---------- */
       .links { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
@@ -622,9 +667,9 @@
 <h1 data-en='In the AI era,&lt;br/&gt;the hardest part&lt;br/&gt;is not starting —&lt;br/&gt;it’s &lt;span class="turn"&gt;sustained accumulation&lt;/span&gt;.'><span class="nb">AI 時代下，</span><br/><span class="nb">最難的不是開始，</span><br/><span class="nb">而是<span class="turn">持續累積</span>。</span></h1>
 <p class="sub" data-en="Meng-Lin Wu · Rick Wu — travel, writing, and the people walking together">吳孟霖 Rick Wu｜旅行、寫作，和一群一起走的人</p>
 <p class="hero-position" data-en="Engineer × Writer × Servant, altruistic leadership. My speaking theme: in the AI era, train endurance, accumulation, grit, creativity and teamwork — 111 talks, including TEDxTKU.">工程師 × 作家 × 僕人式利他領導——演講主軸：AI 時代，練持久力、累積力、堅毅、創意與團隊力。111 場演講（含 TEDxTKU）。</p>
-<p class="lede" data-en="“If you want to do it, be brave and just do it.” This website was finished in a single day — but however fast the tools get, they cannot invent the content. It stands on twenty years of accumulation: articles written one by one, talks given one by one, and a team walking together. AI can speed up output; it cannot speed up trust, taste or companionship. Those can only be bought with time. Starting with a blog in 2006, I gradually brought people together — co-founding Wind30 with four fellow bloggers, then walking with CoWrite30’s coaches, writers and volunteers into schools and communities. What’s collected here is not one person’s portfolio, but the writing a team has made by walking together.">
-              「想，就勇敢去做吧。」這個網站，一天就完成了——但工具再快，也變不出內容；
-              靠的是過去二十年，一篇一篇寫、一場一場講、一群人一起走出來的累積。
+<p class="geo-def" data-en="Meng-Lin Wu (Rick Wu) is a MediaTek engineer, a writer, and the founder of the CoWrite30 Public-Benefit Learning Network; his speaking topics cover innovation and accumulation, writing and education innovation, and careers and cross-disciplinary growth.">吳孟霖（Rick Wu）是聯發科工程師、作家與樂寫公益學習網創辦人，演講主題涵蓋創新與累積、寫作與教育創新、職涯與跨界成長。</p>
+<p class="lede" data-en="“If you want to do it, be brave and just do it.” It stands on twenty years of accumulation: articles written one by one, talks given one by one, and a team walking together. AI can speed up output; it cannot speed up trust, taste or companionship. Those can only be bought with time. Starting with a blog in 2006, I gradually brought people together — co-founding Wind30 with four fellow bloggers, then walking with CoWrite30’s coaches, writers and volunteers into schools and communities. What’s collected here is not one person’s portfolio, but the writing a team has made by walking together.">
+              「想，就勇敢去做吧。」這一切靠的是過去二十年，一篇一篇寫、一場一場講、一群人一起走出來的累積。
               AI 可以加速產出，卻加速不了信任、品味與陪伴，那些只能用時間換。
               從 2006 年寫部落格出發，陸續把人聚起來：和四位部落客創辦瘋城部落做在地走讀，
               陪樂寫的教練、寫手與志工，把寫作帶進校園與社區。這裡收的不是一個人的作品集，
@@ -680,7 +725,7 @@
 <p class="fp-proof" data-en="Wind30 founded 2010&lt;br/&gt;four team-created 《樂遊台灣》 volumes">瘋城部落 2010 年創立<br/>《樂遊台灣》四本團隊共創</p>
 </div>
 </div>
-<p class="fp-years-t" data-en='Twenty years of accumulation, &lt;span class="turn"&gt;assembled in one day&lt;/span&gt;:'>二十年的累積，<span class="turn">一天組裝完成</span>：</p>
+<p class="fp-years-t" data-en='Twenty years of accumulation, &lt;span class="turn"&gt;meeting here&lt;/span&gt;:'>二十年的累積，<span class="turn">在這裡相遇</span>：</p>
 <div class="fp-years">
 <div class="fp-y"><b>2006</b><span data-en="Started the blog">開始寫部落格</span></div>
 <div class="fp-y"><b>2010</b><span data-en="Wind30 founded">瘋城部落創立</span></div>
@@ -688,7 +733,6 @@
 <div class="fp-y"><b>2018</b><span data-en="Into rural schools">走進偏鄉學校</span></div>
 <div class="fp-y"><b>2021</b><span data-en="Public-Benefit Learning Network launched">公益學習網上線</span></div>
 <div class="fp-y"><b>2025</b><span data-en="Cheng Youwei Gold Award (team)">程有威金獎（團隊）</span></div>
-<div class="fp-y now"><b>2026</b><span data-en="This website — finished in one day">這個網站，一天完成</span></div>
 </div>
 <div class="fp-close">
 <p data-en="These five capacities are the theme I speak on now — for companies, for schools, and for anyone thinking about their next step.">這五種力，就是我現在演講的主軸——談給企業、學校，也談給正在想下一步的人。</p>
@@ -891,6 +935,31 @@
 <figcaption data-en="2025 · With Wang Yong-fu （福哥）, a senior speaker I have learned a great deal from, at a recent event.">2025・與福哥（王永福）在活動舞台邊合影——一路以來向他學習很多。</figcaption>
 </figure>
 </div>
+<h3 class="g-sub" data-en="Speaking FAQ">演講邀約常見問題</h3>
+<div class="card faq">
+<dl>
+<div class="faq-item">
+<dt data-en="How do I invite you to speak?">如何邀約演講？</dt>
+<dd data-en='Please email &lt;a href="mailto:rick.wind30@gmail.com"&gt;rick.wind30@gmail.com&lt;/a&gt;, or get in touch via the LINE Official Account &lt;a href="https://line.me/R/ti/p/@765ekqvw" target="_blank" rel="noopener"&gt;@765ekqvw&lt;/a&gt; or &lt;a href="https://tw.linkedin.com/in/wurick" target="_blank" rel="noopener"&gt;LinkedIn&lt;/a&gt;. It helps to include the date and location (or online), the audience, the preferred topic, and the session length and format, so the talk can be tailored to the occasion.'>歡迎來信 <a href="mailto:rick.wind30@gmail.com">rick.wind30@gmail.com</a>，或透過 LINE 官方帳號 <a href="https://line.me/R/ti/p/@765ekqvw" rel="noopener" target="_blank">@765ekqvw</a>、<a href="https://tw.linkedin.com/in/wurick" rel="noopener" target="_blank">LinkedIn</a> 聯繫。來信時請附上日期與地點（或線上）、聽眾對象、希望的主題，以及時長與形式，方便依現場調整內容。</dd>
+</div>
+<div class="faq-item">
+<dt data-en="What topics do you speak on?">演講主題有哪些？</dt>
+<dd data-en="There are three main topics: innovation and accumulation, writing and education innovation, and careers and cross-disciplinary growth; each can stand alone, or be adjusted and combined for a particular audience. The thread running through them in the AI era is sustained accumulation — endurance, accumulation, grit, creativity and teamwork.">主要有三大主題：創新與累積、寫作與教育創新、職涯與跨界成長，每個主題都可以獨立成一場，也可以依對象調整組合。AI 時代的主軸是持續累積，談持久力、累積力、堅毅、創意與團隊力這五種力。</dd>
+</div>
+<div class="faq-item">
+<dt data-en="Who are the talks for?">適合哪些對象？</dt>
+<dd data-en="It depends on the topic: innovation and accumulation suits companies, R&amp;D teams, EMBA and executive programs, and innovation forums; writing and education innovation suits schools, teachers, education innovators, and CSR/ESG and volunteer programs. Careers and cross-disciplinary growth is aimed at university and senior-high students, youth career programs and new employees.">依主題而定：創新與累積適合企業、研發團隊、EMBA／在職專班與創新論壇；寫作與教育創新適合學校、教師、教育創新單位，以及企業 CSR／ESG 與志工計畫。職涯與跨界成長則適合大學生、高中生、青年職涯活動與新進員工。</dd>
+</div>
+<div class="faq-item">
+<dt data-en="What language do you speak in?">演講語言？</dt>
+<dd data-en="Talks are mainly in Chinese, and inquiries in either Chinese or English are welcome. This site also has an English version so friends abroad can read about the topics and experience first; if an English session is needed, please feel free to write and discuss it.">演講以中文為主，邀約來信中文、英文都可以。本站備有英文版，供海外朋友先了解演講主題與經歷；如需英文場次，歡迎來信討論。</dd>
+</div>
+<div class="faq-item">
+<dt data-en="What is your speaking experience?">演講經歷如何？</dt>
+<dd data-en="From 2005 to 2025, I have given 111 invited talks for universities, companies, schools and foundations. In 2015 I gave the 18-minute TEDxTKU talk “The Power of Accumulation”, about using after-work hours to write books and help start a travel association.">2005–2025 年累計受邀演講 111 場，邀請單位包括大學、企業、學校與基金會。2015 年在 TEDxTKU 年會發表 18 分鐘演講「累積的力量」，分享如何利用下班時間寫書、參與創辦旅行協會。</dd>
+</div>
+</dl>
+</div>
 <div class="card next">
 <div>
 <h3 data-en="How to invite">邀約方式</h3>
@@ -913,6 +982,7 @@
 <!-- ============ ABOUT ============ -->
 <section aria-labelledby="h-about" class="view-panel" data-view="about" id="about">
 <div class="sec-head"><span class="sec-no">貳</span><h2 data-en="About Rick" id="h-about">關於 Rick</h2></div>
+<p class="geo-def geo-def-sec" data-en="Meng-Lin Wu (Rick Wu) is a MediaTek engineer, a writer, and the founder of the CoWrite30 Public-Benefit Learning Network; his speaking topics cover innovation and accumulation, writing and education innovation, and careers and cross-disciplinary growth.">吳孟霖（Rick Wu）是聯發科工程師、作家與樂寫公益學習網創辦人，演講主題涵蓋創新與累積、寫作與教育創新、職涯與跨界成長。</p>
 <p class="sec-desc" data-en="Travel and writing are both ways of knowing the world, but what matters more is leaving the method with a group of people, so partners and children can walk their own paths. The point is not how much one person has done, but that the teams who have walked together are still carrying on, each in their own place.">旅行與寫作都是認識世界的方式，但更重要的是把方法留給一群人，讓夥伴與孩子走出自己的路——重點不是一個人做了多少，而是一起走出來的團隊，正在各自的現場繼續做下去。</p>
 <div class="about-grid">
 <div class="card about-main">
