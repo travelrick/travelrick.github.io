@@ -4,11 +4,24 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+<script>
+      // Decide language before first paint so ?lang=en never flashes (or sticks on) Chinese,
+      // even if a later script fails. Accepts lang=en in the query string or after the hash.
+      (function () {
+        try {
+          var s = (window.location.search || "") + " " + (window.location.hash || "");
+          if (/[?&#]lang=en(?=$|[&#\s])/i.test(s)) {
+            document.documentElement.lang = "en";
+            document.documentElement.setAttribute("data-lang-initial", "en");
+          }
+        } catch (e) {}
+      })();
+    </script>
 <meta content="light dark" name="color-scheme"/>
 <link href="data:," rel="icon"/>
 <title>吳孟霖 Rick Wu｜演講邀約・工程師作家・創新教育講者｜轉個彎旅行</title>
-<meta content="吳孟霖（Rick Wu）演講邀約：聯發科 Modem 軟體技術優化主管、17 年 5G 模組軟體與自動化經驗，兼具作家身分，並以僕人式利他領導陪伴志工團隊。TEDxTKU 講者，2005–2025 累計 111 場演講，演講主軸為 AI 時代的核心能力——持久力、累積力、堅毅、創意與團隊力，主題涵蓋創新與累積、寫作與教育創新（偏鄉公益學習網、AI 學伴）、職涯與跨界成長。轉個彎旅行收錄 1,214 篇文章、個人著作與《樂遊台灣》系列、樂寫與瘋城部落團隊成果。" name="description"/>
-<meta content="吳孟霖,Rick Wu,演講邀約,演講講者,創新教育講者,工程師作家,TED講者,TEDxTKU,累積的力量,AI時代,時間累積,持久力,累積力,堅毅,創意,團隊力,寫作教育,偏鄉教育,公益學習網,樂寫,CoWrite30,瘋城部落,Wind30,職涯成長,跨界創新,僕人式領導,利他領導,servant leadership,聯發科,5G,轉個彎旅行,Travel Rick" name="keywords"/>
+<meta content="AI 時代下，最難的不是開始，而是持續累積。吳孟霖（Rick Wu）演講邀約：聯發科 Modem 軟體技術優化主管、17 年 5G 模組軟體與自動化經驗，兼具作家身分，並以僕人式利他領導陪伴志工團隊。TEDxTKU 講者，2005–2025 累計 111 場演講，演講主軸為 AI 時代的核心能力——持久力、累積力、堅毅、創意與團隊力，主題涵蓋創新與累積、寫作與教育創新（偏鄉公益學習網、AI 學伴）、職涯與跨界成長。轉個彎旅行收錄 1,214 篇文章、個人著作與《樂遊台灣》系列、樂寫與瘋城部落團隊成果。" name="description"/>
+<meta content="吳孟霖,Rick Wu,演講邀約,演講講者,創新教育講者,工程師作家,TED講者,TEDxTKU,累積的力量,AI時代,最難的不是開始,而是持續累積,持續累積,時間累積,持久力,累積力,堅毅,創意,團隊力,寫作教育,偏鄉教育,公益學習網,樂寫,CoWrite30,瘋城部落,Wind30,職涯成長,跨界創新,僕人式領導,利他領導,servant leadership,聯發科,5G,轉個彎旅行,Travel Rick" name="keywords"/>
 <meta content="吳孟霖 Rick Wu" name="author"/>
 <meta content="index,follow,max-image-preview:large" name="robots"/>
 <link href="https://travelrick.github.io/" rel="canonical"/>
@@ -205,6 +218,7 @@
       .hero-grid { display: grid; grid-template-columns: 1.05fr .95fr; gap: 36px; align-items: center; }
       .hero h1 { font-family: "Noto Serif TC", serif; font-weight: 900; font-size: clamp(2.2rem, 5.2vw, 3.45rem); line-height: 1.22; margin: 0 0 6px; }
       .hero h1 .turn { color: var(--brick); }
+      .hero h1 .nb { white-space: nowrap; }
       .hero .sub { font-family: "Noto Serif TC", serif; font-size: clamp(1.05rem, 2.4vw, 1.3rem); color: var(--ink-soft); margin: 0 0 18px; line-height: 1.6; }
       .hero p.lede { color: var(--ink-soft); margin: 0 0 22px; max-width: 34em; }
       .hero-meta { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 26px; }
@@ -516,6 +530,12 @@
       .topnav .wrap { align-items: center; }
       .nav-scroll { display: flex; gap: 2px 4px; flex-wrap: wrap; flex: 1 1 auto; min-width: 0; }
       .nav-scroll::-webkit-scrollbar { display: none; }
+      /* collapsed nav (narrow screens): current page + menu button + language, one row */
+      .nav-current { display: none; font-weight: 700; font-size: .92rem; color: var(--teal); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+      .nav-toggle { display: none; align-items: center; gap: 6px; margin-left: auto; border: 1px solid var(--line-strong); background: var(--bg-raise); color: var(--ink); font: inherit; font-size: .85rem; font-weight: 700; padding: 4px 12px; border-radius: 999px; cursor: pointer; min-height: 2.25rem; flex: 0 0 auto; }
+      .nav-toggle svg { flex: 0 0 auto; }
+      .topnav.open .nav-toggle { background: var(--teal); border-color: var(--teal); color: #fff; }
+      @media (prefers-color-scheme: dark) { .topnav.open .nav-toggle { color: #0f1512; } }
       .lang-toggle { margin-left: 10px; display: inline-flex; flex: 0 0 auto; align-self: center; border: 1px solid var(--line-strong); border-radius: 999px; overflow: hidden; background: var(--bg-raise); }
       @media (max-width: 640px) { .nav-scroll { flex-wrap: wrap; overflow-x: visible; } .lang-toggle { margin-left: auto; } }
       .lang-toggle button { border: none; background: transparent; color: var(--ink-soft); font: inherit; font-size: .85rem; font-weight: 700; padding: 4px 13px; cursor: pointer; min-height: 2.25rem; }
@@ -536,12 +556,43 @@
         section { padding-top: 44px; }
         .eps .ed { display: none; }
       }
+
+      /* ---------- narrow screens: one-row nav, calmer hero ---------- */
+      @media (max-width: 1080px) {
+        .topnav .wrap { flex-wrap: wrap; overflow-x: visible; row-gap: 0; padding-top: 8px; padding-bottom: 8px; }
+        .nav-current { display: block; flex: 0 1 auto; }
+        .nav-toggle { display: inline-flex; }
+        .lang-toggle { margin-left: 8px; }
+        .nav-scroll { display: none; order: 4; flex-basis: 100%; padding: 10px 0 4px; gap: 6px; }
+        .topnav.open .nav-scroll { display: flex; flex-wrap: wrap; }
+        .topnav.open .nav-scroll a { padding: 8px 14px; font-size: .92rem; border: 1px solid var(--line); background: var(--bg-raise); }
+        .topnav.open .nav-scroll a.active { background: var(--teal); border-color: var(--teal); }
+      }
+      /* English labels are longer, so collapse earlier to keep the bar on one row */
+      @media (max-width: 1340px) {
+        html[lang="en"] .topnav .wrap { flex-wrap: wrap; overflow-x: visible; row-gap: 0; padding-top: 8px; padding-bottom: 8px; }
+        html[lang="en"] .nav-current { display: block; flex: 0 1 auto; }
+        html[lang="en"] .nav-toggle { display: inline-flex; }
+        html[lang="en"] .lang-toggle { margin-left: 8px; }
+        html[lang="en"] .nav-scroll { display: none; order: 4; flex-basis: 100%; padding: 10px 0 4px; gap: 6px; }
+        html[lang="en"] .topnav.open .nav-scroll { display: flex; flex-wrap: wrap; }
+        html[lang="en"] .topnav.open .nav-scroll a { padding: 8px 14px; font-size: .92rem; border: 1px solid var(--line); background: var(--bg-raise); }
+        html[lang="en"] .topnav.open .nav-scroll a.active { background: var(--teal); border-color: var(--teal); }
+      }
+      @media (max-width: 640px) {
+        .hero { padding-top: 26px; }
+        .hero h1 { font-size: clamp(1.85rem, 8.6vw, 2.3rem); line-height: 1.32; }
+        html[lang="en"] .hero h1 { font-size: clamp(1.7rem, 7.6vw, 2.1rem); }
+        .hero .sub { font-size: 1.02rem; }
+        .hero-position { font-size: .92rem; line-height: 1.65; }
+      }
     </style>
 </head>
 <body>
 <nav aria-label="本站導覽" class="topnav" data-en-aria="Site navigation">
 <div class="wrap">
-<div class="nav-scroll">
+<span aria-hidden="true" class="nav-current" id="nav-current"></span>
+<div class="nav-scroll" id="nav-scroll">
 <a class="nav-link" data-en="Home" data-view="home" href="#home">首頁</a>
 <a class="nav-link" data-en="Speaking · TED" data-view="ted" href="#ted">演講邀約・TED</a>
 <a class="nav-link" data-en="About Rick" data-view="about" href="#about">關於 Rick</a>
@@ -554,6 +605,7 @@
 <a class="nav-link" data-en="Voices of CoWrite30 Podcast" data-view="podcast" href="#podcast">樂寫之聲 Podcast</a>
 <a class="nav-link" data-en="Find Me" data-view="links" href="#links">找到我</a>
         </div>
+<button aria-controls="nav-scroll" aria-expanded="false" aria-label="導覽選單" class="nav-toggle" data-en-aria="Navigation menu" id="nav-toggle" type="button"><svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-width="2.2" viewBox="0 0 24 24" width="16"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span data-en="Menu">選單</span></button>
 <div class="lang-toggle" role="group" aria-label="Language / 語言"><button type="button" data-lang="zh" aria-pressed="true">中文</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div>
 </div>
 </nav>
@@ -562,7 +614,7 @@
 <header class="hero view-panel active" data-view="home" id="home">
 <div class="hero-grid">
 <div>
-<h1 data-en='AI can do most things.&lt;br/&gt;The hardest part left is &lt;span class="turn"&gt;accumulation over time&lt;/span&gt;.'>AI 能做大部分的事，<br/>最難的是<span class="turn">時間累積</span>。</h1>
+<h1 data-en='In the AI era,&lt;br/&gt;the hardest part&lt;br/&gt;is not starting —&lt;br/&gt;it’s &lt;span class="turn"&gt;sustained accumulation&lt;/span&gt;.'><span class="nb">AI 時代下，</span><br/><span class="nb">最難的不是開始，</span><br/><span class="nb">而是<span class="turn">持續累積</span>。</span></h1>
 <p class="sub" data-en="Meng-Lin Wu · Rick Wu — travel, writing, and the people walking together">吳孟霖 Rick Wu｜旅行、寫作，和一群一起走的人</p>
 <p class="hero-position" data-en="Engineer × Writer × Servant, altruistic leadership. My speaking theme: in the AI era, train endurance, accumulation, grit, creativity and teamwork — 111 talks, including TEDxTKU.">工程師 × 作家 × 僕人式利他領導——演講主軸：AI 時代，練持久力、累積力、堅毅、創意與團隊力。111 場演講（含 TEDxTKU）。</p>
 <p class="lede" data-en="“If you want to do it, be brave and just do it.” This website was finished in a single day — but however fast the tools get, they cannot invent the content. It stands on twenty years of accumulation: articles written one by one, talks given one by one, and a team walking together. AI can speed up output; it cannot speed up trust, taste or companionship. Those can only be bought with time. Starting with a blog in 2006, I gradually brought people together — co-founding Wind30 with four fellow bloggers, then walking with CoWrite30’s coaches, writers and volunteers into schools and communities. What’s collected here is not one person’s portfolio, but the writing a team has made by walking together.">
@@ -1763,6 +1815,27 @@
         var panels = Array.prototype.slice.call(document.querySelectorAll(".view-panel"));
         var navLinks = Array.prototype.slice.call(document.querySelectorAll(".nav-link"));
 
+        // Collapsed nav on narrow screens: menu button + current-page label
+        var navEl = document.querySelector(".topnav");
+        var navToggle = document.getElementById("nav-toggle");
+        var navCurrent = document.getElementById("nav-current");
+        function setMenu(open) {
+          if (!navEl || !navToggle) return;
+          navEl.classList.toggle("open", open);
+          navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+        }
+        function updateNavCurrent(id) {
+          if (navCurrent) navCurrent.textContent = labels()[id] || "";
+        }
+        if (navToggle) {
+          navToggle.addEventListener("click", function () {
+            setMenu(!navEl.classList.contains("open"));
+          });
+        }
+        document.addEventListener("keydown", function (ev) {
+          if (ev.key === "Escape") setMenu(false);
+        });
+
         // Inject prev / home / next bar into every non-home panel
         function panelNavHTML(id) {
           var idx = ORDER.indexOf(id);
@@ -1789,6 +1862,7 @@
         });
         document.addEventListener("langchange", function () {
           applyTitle();
+          updateNavCurrent(currentView);
           var en = document.documentElement.lang === "en";
           document.querySelectorAll(".panel-nav").forEach(function (nav) {
             nav.setAttribute("aria-label", en ? "Section navigation" : "分頁導覽");
@@ -1805,9 +1879,10 @@
             a.classList.toggle("active", on);
             if (on) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
           });
-          // keep the active tab visible in the sticky bar on mobile
+          updateNavCurrent(id);
+          // keep the active tab visible in the sticky bar when the nav is expanded
           var activeLink = document.querySelector(".nav-link.active");
-          if (activeLink && activeLink.scrollIntoView) {
+          if (activeLink && activeLink.scrollIntoView && activeLink.offsetParent !== null) {
             try { activeLink.scrollIntoView({ block: "nearest", inline: "center", behavior: "smooth" }); } catch (e) {}
           }
           if (updateHash !== false) {
@@ -1827,6 +1902,7 @@
           var id = href.slice(1);
           if (ORDER.indexOf(id) === -1) return;
           ev.preventDefault();
+          setMenu(false);
           showView(id, true);
         });
 
@@ -1865,7 +1941,9 @@
         function setLang(lang, updateUrl) {
           var en = lang === "en";
           document.documentElement.lang = en ? "en" : "zh-Hant";
-          els.forEach(function (el) { el.innerHTML = el.getAttribute(en ? "data-en" : "data-zh"); });
+          els.forEach(function (el) {
+            try { el.innerHTML = el.getAttribute(en ? "data-en" : "data-zh"); } catch (e) {}
+          });
           imgs.forEach(function (el) { el.setAttribute("alt", el.getAttribute(en ? "data-en-alt" : "data-zh-alt")); });
           phs.forEach(function (el) { el.setAttribute("placeholder", el.getAttribute(en ? "data-en-placeholder" : "data-zh-placeholder")); });
           ars.forEach(function (el) { el.setAttribute("aria-label", el.getAttribute(en ? "data-en-aria" : "data-zh-aria")); });
@@ -1884,11 +1962,23 @@
         btns.forEach(function (b) {
           b.addEventListener("click", function () { setLang(b.getAttribute("data-lang"), true); });
         });
+        // Honour ?lang=en (also &lang=en, #view?lang=en, any case). The head script
+        // already flagged it before paint; re-check here in case that flag is missing.
         var initial = "zh";
         try {
-          if (new URLSearchParams(window.location.search).get("lang") === "en") initial = "en";
+          if (document.documentElement.getAttribute("data-lang-initial") === "en") initial = "en";
+          else {
+            var s = (window.location.search || "") + " " + (window.location.hash || "");
+            if (/[?&#]lang=en(?=$|[&#\s])/i.test(s)) initial = "en";
+          }
         } catch (e) {}
-        if (initial === "en") setLang("en", false);
+        if (initial === "en") {
+          if (document.readyState === "loading") {
+            document.addEventListener("DOMContentLoaded", function () { setLang("en", false); });
+          } else {
+            setLang("en", false);
+          }
+        }
       })();
     </script>
 </body>
