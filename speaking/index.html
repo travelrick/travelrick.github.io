@@ -66,7 +66,6 @@
         "https://tw.linkedin.com/in/wurick",
         "https://www.facebook.com/travelrick",
         "https://riverkid.pixnet.net/blog",
-        "https://www.facebook.com/wind30",
         "https://cowrite30.com"
       ]
     },
@@ -399,11 +398,37 @@
       .lib-count { color: var(--muted); font-size: .9rem; margin: 0 0 14px; }
       .lib-count b { color: var(--ink); }
       .lib-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
-      .work { display: flex; flex-direction: column; padding: 18px 20px; text-decoration: none; color: var(--ink); }
+      .work { display: flex; flex-direction: column; padding: 0; overflow: hidden; text-decoration: none; color: var(--ink); }
+      .work .w-media { display: block; aspect-ratio: 16 / 9; overflow: hidden; background: var(--teal-soft); flex: 0 0 auto; }
+      .work .w-media img { width: 100%; height: 100%; object-fit: cover; display: block; }
+      .work .w-media img[src$="book-green.jpg"], .work .w-media img[src$="lib-cowrite-book4.jpg"], .work .w-media img[src$="lib-cowrite-museum.jpg"], .work .w-media img[src$="lib-pixnet-turkey-march.jpg"] { object-fit: contain; background: #fff; }
+      .work .w-art { height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; color: #fff; text-align: center; padding: 14px; background: linear-gradient(135deg, #175e4b, #2c7a5f); }
+      .work .w-art .wa-cat { font-family: "Noto Serif TC", serif; font-weight: 900; font-size: 1.35rem; letter-spacing: .08em; line-height: 1.35; text-shadow: 0 1px 8px rgba(0,0,0,.35); }
+      .work .w-art .wa-src { font-size: .72rem; font-weight: 700; letter-spacing: .28em; text-indent: .28em; opacity: .88; }
+      .work .w-art.art-pixnet { background: linear-gradient(135deg, #175e4b, #3a8a6d); }
+      .work .w-art.art-businesstoday { background: linear-gradient(135deg, #8a5a16, #b23a26); }
+      .work .w-art.art-cowrite { background: linear-gradient(135deg, #14532d, #2c7a5f); }
+      .work .w-art.art-wind30 { background: linear-gradient(135deg, #274156, #175e4b); }
+      .work .w-body { display: flex; flex-direction: column; flex: 1; padding: 16px 18px 16px; }
+      .work .w-read { color: var(--teal); font-weight: 700; }
+      .about-portrait { margin: 4px auto 22px; max-width: 414px; }
+      .about-portrait .ap-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+      .about-portrait img { width: 100%; max-width: 200px; margin: 0 auto; aspect-ratio: 1 / 1; height: auto; object-fit: cover; border-radius: 14px; display: block; box-shadow: var(--shadow); }
+      .about-portrait figcaption { font-size: .85rem; color: var(--muted); margin-top: 8px; line-height: 1.65; }
+      .about-portrait figcaption b { color: var(--ink); font-family: "Noto Serif TC", serif; font-size: 1rem; }
+      @media (max-width: 640px) { .about-portrait .ap-grid { grid-template-columns: 1fr; } .about-portrait img { max-width: 200px; margin: 0 auto; } .about-portrait .ap-side { display: none; } }
+      .photo-link { display: block; position: relative; text-decoration: none; color: inherit; }
+      .photo-link:hover { color: inherit; }
+      .photo-link img { transition: filter .25s ease; }
+      .photo-link:hover img { filter: brightness(1.05); }
+      .ph-hint { position: absolute; top: 10px; right: 10px; z-index: 2; background: rgba(18,26,22,.72); color: #fff; font-size: .78rem; font-weight: 700; padding: 4px 12px; border-radius: 999px; backdrop-filter: blur(2px); }
+      .guide-link, .prog-link { display: block; text-decoration: none; color: var(--ink); }
+      .guide-link:hover, .prog-link:hover { border-color: var(--brick); color: var(--ink); }
+      .guide-link .more, .prog-link .read-more { display: inline-block; margin-top: 10px; font-weight: 700; font-size: .88rem; color: var(--teal); }
+      .wind-cta { display: flex; flex-wrap: wrap; gap: 10px; margin: 18px 0 4px; }
       .work:hover { border-color: var(--brick); color: var(--ink); }
       .work .w-top { display: flex; gap: 8px; align-items: center; font-size: .78rem; color: var(--muted); margin-bottom: 8px; flex-wrap: wrap; }
       .work .w-src { font-weight: 700; padding: 2px 9px; border-radius: 999px; background: var(--teal-soft); color: var(--teal); }
-      .work .w-src.fb { background: var(--brick-soft); color: var(--brick); }
       .work .w-src.bt { background: var(--gold-soft); color: var(--gold); }
       .work .w-type { font-weight: 700; padding: 2px 9px; border-radius: 999px; border: 1.5px solid currentColor; }
       .work .w-type.personal { color: var(--brick); }
@@ -1012,7 +1037,7 @@
 <h3 data-en="Summary">經歷摘要</h3>
 <ul>
 <li data-en="&lt;b&gt;Education&lt;/b&gt; — I hold a master’s from NTU’s Graduate Institute of Communication Engineering and was an exchange student at Nanyang Technological University, Singapore."><b>學歷</b>——我畢業於台大電信所，曾至新加坡南洋理工大學交換。</li>
-<li data-en="&lt;b&gt;Writing&lt;/b&gt; — I have written 3 solo books and taken part in the 4 team-created 《樂遊台灣》 volumes; I have written a Business Today column since 2013 (91 pieces), and the article library collects 1,214 works."><b>寫作</b>——我寫了個人著作 3 本，參與團隊共創《樂遊台灣》4 本；2013 年起在《今周刊》寫專欄（91 篇）；文章總庫收錄 1,214 篇。</li>
+<li data-en="&lt;b&gt;Writing&lt;/b&gt; — I have written 3 solo books and taken part in the 4 team-created 《樂遊台灣》 volumes; I have written a Business Today column since 2013 (91 pieces), and the article library collects 1,062 works."><b>寫作</b>——我寫了個人著作 3 本，參與團隊共創《樂遊台灣》4 本；2013 年起在《今周刊》寫專欄（91 篇）；文章總庫收錄 1,062 篇。</li>
 <li data-en="&lt;b&gt;Speaking&lt;/b&gt; — I spoke at TEDxTKU in 2015; from 2005 to 2025 I gave 111 invited talks for universities, companies, schools and foundations."><b>演講</b>——我曾於 2015 年在 TEDxTKU 演講；2005–2025 年共受邀演講 111 場，邀請單位包括大學、企業、學校與基金會。</li>
 <li data-en="&lt;b&gt;Awards&lt;/b&gt; — Cheng Youwei Education Technology Gold Award (2025), Parenting Education Innovation 100 (2025), MediaTek Global Outstanding Volunteer Award (2024), Taiwan’s Top 100 Travellers (2012); the education and volunteering awards were received together with the team."><b>獲獎</b>——程有威教育科技獎金獎（2025）、親子天下教育創新 100（2025）、聯發科全球傑出志工獎（2024）、台灣百大旅行家（2012）；其中教育與志工相關獎項為團隊共同獲得。</li>
 </ul>
@@ -1145,8 +1170,8 @@
         function viewHref(id) { return PAGE_URL[id] ? PAGE_URL[id] + (document.documentElement.lang === "en" ? "?lang=en" : "") : "https://travelrick.github.io/" + (document.documentElement.lang === "en" ? "?lang=en" : "") + (id === "home" ? "" : "#" + id); }
         function viewPageAttr(id) { return PAGE_URL[id] ? ' data-page="' + PAGE_URL[id].split("/")[3] + '"' : ""; }
         var TITLES = {
-          zh: { home:"吳孟霖 Rick Wu｜演講邀約・工程師作家・創新教育講者｜轉個彎旅行", about:"關於 Rick｜吳孟霖 工程師・作家・僕人式利他領導｜轉個彎旅行", travel:"旅行紀事｜吳孟霖 Rick Wu 個人旅行照片與體驗｜轉個彎旅行", library:"文章總庫 1,214 篇｜吳孟霖 Rick Wu｜轉個彎旅行", books:"商業出版・我的書架｜吳孟霖與《樂遊台灣》｜轉個彎旅行", lexie:"樂寫・圓夢寫手 CoWrite30｜轉個彎旅行", gongyi:"走進偏鄉・樂寫公益學習網｜偏鄉寫作教育｜轉個彎旅行", podcast:"樂寫之聲 Podcast｜轉個彎旅行", wind30:"瘋城走讀 Wind30｜新竹文化導覽｜轉個彎旅行", ted:"吳孟霖 Rick Wu｜演講邀約・TED 講者・創新教育講者｜轉個彎旅行", links:"找到我｜吳孟霖 Rick Wu LinkedIn・粉絲團・合作信箱｜轉個彎旅行" },
-          en: { home:"Rick Wu (Meng-Lin Wu) | Speaking · Engineer, Writer, Education Innovator | Travel Rick", about:"About Rick Wu | Engineer, Writer, Servant Leadership | Travel Rick", travel:"Travel Notes | Rick Wu | Travel Rick", library:"Article Library — 1,214 works | Rick Wu | Travel Rick", books:"Commercial Publishing · My Bookshelf | Rick Wu | Travel Rick", lexie:"CoWrite30 · Dream Writers | Travel Rick", gongyi:"Into Rural Taiwan · CoWrite30 Learning Network | Travel Rick", podcast:"Voices of CoWrite30 Podcast | Travel Rick", wind30:"Wind30 Walking Tours, Hsinchu | Travel Rick", ted:"Speaking Invitations · TED Speaker | Rick Wu (Meng-Lin Wu), Innovation & Education Speaker | Travel Rick", links:"Find Me | Rick Wu — LinkedIn, Facebook, Email | Travel Rick" }
+          zh: { home:"吳孟霖 Rick Wu｜演講邀約・工程師作家・創新教育講者｜轉個彎旅行", about:"關於 Rick｜吳孟霖 工程師・作家・僕人式利他領導｜轉個彎旅行", travel:"旅行紀事｜吳孟霖 Rick Wu 個人旅行照片與體驗｜轉個彎旅行", library:"文章總庫 1,062 篇｜吳孟霖 Rick Wu｜轉個彎旅行", books:"商業出版・我的書架｜吳孟霖與《樂遊台灣》｜轉個彎旅行", lexie:"樂寫・圓夢寫手 CoWrite30｜轉個彎旅行", gongyi:"走進偏鄉・樂寫公益學習網｜偏鄉寫作教育｜轉個彎旅行", podcast:"樂寫之聲 Podcast｜轉個彎旅行", wind30:"瘋城走讀 Wind30｜新竹文化導覽｜轉個彎旅行", ted:"吳孟霖 Rick Wu｜演講邀約・TED 講者・創新教育講者｜轉個彎旅行", links:"找到我｜吳孟霖 Rick Wu LinkedIn・粉絲團・合作信箱｜轉個彎旅行" },
+          en: { home:"Rick Wu (Meng-Lin Wu) | Speaking · Engineer, Writer, Education Innovator | Travel Rick", about:"About Rick Wu | Engineer, Writer, Servant Leadership | Travel Rick", travel:"Travel Notes | Rick Wu | Travel Rick", library:"Article Library — 1,062 works | Rick Wu | Travel Rick", books:"Commercial Publishing · My Bookshelf | Rick Wu | Travel Rick", lexie:"CoWrite30 · Dream Writers | Travel Rick", gongyi:"Into Rural Taiwan · CoWrite30 Learning Network | Travel Rick", podcast:"Voices of CoWrite30 Podcast | Travel Rick", wind30:"Wind30 Walking Tours, Hsinchu | Travel Rick", ted:"Speaking Invitations · TED Speaker | Rick Wu (Meng-Lin Wu), Innovation & Education Speaker | Travel Rick", links:"Find Me | Rick Wu — LinkedIn, Facebook, Email | Travel Rick" }
         };
         var currentView = "ted";
         function applyTitle() {
