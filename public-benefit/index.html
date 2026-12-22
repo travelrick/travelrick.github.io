@@ -981,11 +981,11 @@
 <a class="nav-link" data-en="Rural Taiwan" data-view="gongyi" href="https://travelrick.github.io/public-benefit/" data-page="public-benefit">走進偏鄉・公益學習網</a>
 <a class="nav-link" data-en="CoWrite30" data-view="lexie" href="https://travelrick.github.io/cowrite/" data-page="cowrite">樂寫・圓夢寫手</a>
 <a class="nav-link" data-en="Commercial Publishing" data-view="books" href="https://travelrick.github.io/books/" data-page="books">商業出版・我的書架</a>
-<a class="nav-link" data-en="Library" data-view="library" href="https://travelrick.github.io/#library" data-root-view="library">文章總庫</a>
-<a class="nav-link" data-en="Wind30 Tours" data-view="wind30" href="https://travelrick.github.io/#wind30" data-root-view="wind30">瘋城走讀</a>
-<a class="nav-link" data-en="Travel" data-view="travel" href="https://travelrick.github.io/#travel" data-root-view="travel">旅行紀事</a>
-<a class="nav-link" data-en="CoWrite30 Podcast" data-view="podcast" href="https://travelrick.github.io/#podcast" data-root-view="podcast">樂寫之聲 Podcast</a>
-<a class="nav-link" data-en="Find Me" data-view="links" href="https://travelrick.github.io/#links" data-root-view="links">找到我</a>
+<a class="nav-link" data-en="Library" data-view="library" href="https://travelrick.github.io/articles/" data-page="articles">文章總庫</a>
+<a class="nav-link" data-en="Wind30 Tours" data-view="wind30" href="https://travelrick.github.io/wind30/" data-page="wind30">瘋城走讀</a>
+<a class="nav-link" data-en="Travel" data-view="travel" href="https://travelrick.github.io/travel/" data-page="travel">旅行紀事</a>
+<a class="nav-link" data-en="CoWrite30 Podcast" data-view="podcast" href="https://travelrick.github.io/podcast/" data-page="podcast">樂寫之聲 Podcast</a>
+<a class="nav-link" data-en="Find Me" data-view="links" href="https://travelrick.github.io/contact/" data-page="contact">找到我</a>
         </div>
 <button aria-controls="nav-scroll" aria-expanded="false" aria-label="導覽選單" class="nav-toggle" data-en-aria="Navigation menu" id="nav-toggle" type="button"><svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-width="2.2" viewBox="0 0 24 24" width="16"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span data-en="Menu">選單</span></button>
 <div class="lang-toggle" role="group" aria-label="Language / 語言"><button type="button" data-lang="zh" aria-pressed="true">中文</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div>
@@ -1139,6 +1139,11 @@
 <span><a data-en="Public-Benefit Learning Network" href="https://travelrick.github.io/public-benefit/" data-page="public-benefit">公益學習網專頁</a></span>
 <span><a data-en="CoWrite30" href="https://travelrick.github.io/cowrite/" data-page="cowrite">樂寫專頁</a></span>
 <span><a data-en="Bookshelf" href="https://travelrick.github.io/books/" data-page="books">我的書架專頁</a></span>
+<span><a data-en="Article library" href="https://travelrick.github.io/articles/" data-page="articles">文章總庫專頁</a></span>
+<span><a data-en="Wind30 walking tours" href="https://travelrick.github.io/wind30/" data-page="wind30">瘋城走讀專頁</a></span>
+<span><a data-en="Travel notes" href="https://travelrick.github.io/travel/" data-page="travel">旅行紀事專頁</a></span>
+<span><a data-en="Voices of CoWrite30 Podcast" href="https://travelrick.github.io/podcast/" data-page="podcast">樂寫之聲 Podcast 專頁</a></span>
+<span><a data-en="Find me / contact" href="https://travelrick.github.io/contact/" data-page="contact">找到我・聯絡專頁</a></span>
 </div>
 </footer>
 </main>
@@ -1150,7 +1155,7 @@
         var LABEL = { home:"首頁", about:"關於 Rick", travel:"旅行紀事", library:"文章總庫", books:"商業出版・我的書架", lexie:"樂寫・圓夢寫手", gongyi:"走進偏鄉・樂寫公益學習網", podcast:"樂寫之聲 Podcast", wind30:"瘋城走讀", ted:"演講邀約・TED", links:"找到我" };
         var LABEL_EN = { home:"Home", about:"About Rick", travel:"Travel Notes", library:"Article Library", books:"Commercial Publishing · My Bookshelf", lexie:"CoWrite30 · Dream Writers", gongyi:"Into Rural Taiwan · Learning Network", podcast:"Voices of CoWrite30 Podcast", wind30:"Wind30 Walking Tours", ted:"Speaking · TED", links:"Find Me" };
         function labels() { return document.documentElement.lang === "en" ? LABEL_EN : LABEL; }
-        var PAGE_URL = {ted:"https://travelrick.github.io/speaking/", about:"https://travelrick.github.io/about/", gongyi:"https://travelrick.github.io/public-benefit/", lexie:"https://travelrick.github.io/cowrite/", books:"https://travelrick.github.io/books/"};
+        var PAGE_URL = {ted:"https://travelrick.github.io/speaking/", about:"https://travelrick.github.io/about/", gongyi:"https://travelrick.github.io/public-benefit/", lexie:"https://travelrick.github.io/cowrite/", books:"https://travelrick.github.io/books/", library:"https://travelrick.github.io/articles/", wind30:"https://travelrick.github.io/wind30/", travel:"https://travelrick.github.io/travel/", podcast:"https://travelrick.github.io/podcast/", links:"https://travelrick.github.io/contact/"};
         function viewHref(id) { return PAGE_URL[id] ? PAGE_URL[id] + (document.documentElement.lang === "en" ? "?lang=en" : "") : "https://travelrick.github.io/" + (document.documentElement.lang === "en" ? "?lang=en" : "") + (id === "home" ? "" : "#" + id); }
         function viewPageAttr(id) { return PAGE_URL[id] ? ' data-page="' + PAGE_URL[id].split("/")[3] + '"' : ""; }
         var TITLES = {
