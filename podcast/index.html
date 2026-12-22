@@ -1,0 +1,1255 @@
+<!doctype html>
+
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+<script>
+      // Decide language before first paint so ?lang=en never flashes (or sticks on) Chinese,
+      // even if a later script fails. Accepts lang=en in the query string or after the hash.
+      (function () {
+        try {
+          var s = (window.location.search || "") + " " + (window.location.hash || "");
+          if (/[?&#]lang=en(?=$|[&#\s])/i.test(s)) {
+            document.documentElement.lang = "en";
+            document.documentElement.setAttribute("data-lang-initial", "en");
+          }
+        } catch (e) {}
+      })();
+    </script>
+<meta content="light dark" name="color-scheme"/>
+<link href="data:," rel="icon"/>
+<title>樂寫之聲 Podcast｜樂寫 CoWrite30・吳孟霖 Rick Wu｜轉個彎旅行</title>
+<meta content="樂寫之聲 Podcast：樂寫團隊製作的聲音節目，訪談寫作者、教練與學習者，談寫作教育、閱讀與累積。由吳孟霖（Rick Wu）與樂寫夥伴一起，把文字的現場說給你聽。" name="description"/>
+<meta content="樂寫之聲,Podcast,樂寫,CoWrite30,寫作教育,吳孟霖,Rick Wu,轉個彎旅行,Travel Rick" name="keywords"/>
+<meta content="吳孟霖 Rick Wu" name="author"/>
+<meta content="index,follow,max-image-preview:large" name="robots"/>
+<link href="https://travelrick.github.io/podcast/" rel="canonical"/>
+<link href="https://travelrick.github.io/podcast/" hreflang="zh-Hant" rel="alternate"/>
+<link href="https://travelrick.github.io/podcast/?lang=en" hreflang="en" rel="alternate"/>
+<link href="https://travelrick.github.io/podcast/" hreflang="x-default" rel="alternate"/>
+<meta content="website" property="og:type"/>
+<meta content="轉個彎旅行 Travel Rick" property="og:site_name"/>
+<meta content="zh_TW" property="og:locale"/>
+<meta content="en_US" property="og:locale:alternate"/>
+<meta content="樂寫之聲 Podcast｜樂寫 CoWrite30・吳孟霖 Rick Wu｜轉個彎旅行" property="og:title"/>
+<meta content="樂寫之聲 Podcast：樂寫團隊製作的聲音節目，訪談寫作者、教練與學習者，談寫作教育、閱讀與累積。由吳孟霖（Rick Wu）與樂寫夥伴一起，把文字的現場說給你聽。" property="og:description"/>
+<meta content="https://travelrick.github.io/podcast/" property="og:url"/>
+<meta content="https://travelrick.github.io/assets/hero-book-launch.jpg" property="og:image"/>
+<meta content="《樂遊台灣．島嶼慢行》新書分享會，吳孟霖與樂寫團隊成員及讀者合影" property="og:image:alt"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="樂寫之聲 Podcast｜樂寫 CoWrite30・吳孟霖 Rick Wu｜轉個彎旅行" name="twitter:title"/>
+<meta content="樂寫之聲 Podcast：樂寫團隊製作的聲音節目，訪談寫作者、教練與學習者，談寫作教育、閱讀與累積。由吳孟霖（Rick Wu）與樂寫夥伴一起，把文字的現場說給你聽。" name="twitter:description"/>
+<meta content="https://travelrick.github.io/assets/hero-book-launch.jpg" name="twitter:image"/>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://travelrick.github.io/#rick-wu",
+      "name": "吳孟霖",
+      "alternateName": [
+        "Rick Wu",
+        "Meng-Lin Wu",
+        "轉個彎旅行",
+        "Travel Rick"
+      ],
+      "url": "https://travelrick.github.io/",
+      "image": "https://travelrick.github.io/assets/hero-book-launch.jpg",
+      "email": "mailto:rick.wind30@gmail.com",
+      "jobTitle": [
+        "聯發科 Modem 軟體技術優化主管",
+        "作家",
+        "演講講者",
+        "樂寫 CoWrite30 創辦人"
+      ],
+      "description": "工程師 × 作家，以僕人式利他領導陪伴志工團隊。17 年 5G 模組軟體、資料科學與自動化經驗；TEDxTKU 講者，2005–2025 累計 111 場演講，主題涵蓋創新與累積、寫作與教育創新、職涯與跨界成長。",
+      "worksFor": {
+        "@type": "Organization",
+        "name": "聯發科技 MediaTek"
+      },
+      "alumniOf": [
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "國立臺灣大學電信工程學研究所"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "新加坡南洋理工大學 Nanyang Technological University"
+        }
+      ],
+      "knowsAbout": [
+        "5G modem 軟體",
+        "軟體自動化",
+        "資料科學",
+        "創新管理",
+        "寫作教育",
+        "偏鄉教育",
+        "公益學習網",
+        "AI 學伴",
+        "職涯成長",
+        "跨界創新",
+        "文化走讀",
+        "旅行寫作",
+        "僕人式利他領導",
+        "servant leadership"
+      ],
+      "award": [
+        "2025 程有威教育科技獎金獎",
+        "2025 親子天下教育創新100入選",
+        "2024 聯發科全球傑出志工獎",
+        "2012 台灣百大旅行家"
+      ],
+      "sameAs": [
+        "https://tw.linkedin.com/in/wurick",
+        "https://www.facebook.com/travelrick",
+        "https://riverkid.pixnet.net/blog",
+        "https://cowrite30.com"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://travelrick.github.io/#website",
+      "url": "https://travelrick.github.io/",
+      "name": "轉個彎旅行 Travel Rick",
+      "inLanguage": [
+        "zh-Hant",
+        "en"
+      ],
+      "author": {
+        "@id": "https://travelrick.github.io/#rick-wu"
+      },
+      "about": {
+        "@id": "https://travelrick.github.io/#rick-wu"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://travelrick.github.io/podcast/#webpage",
+      "url": "https://travelrick.github.io/podcast/",
+      "name": "樂寫之聲 Podcast｜樂寫 CoWrite30・吳孟霖 Rick Wu｜轉個彎旅行",
+      "description": "樂寫之聲 Podcast：樂寫團隊製作的聲音節目，訪談寫作者、教練與學習者，談寫作教育、閱讀與累積。由吳孟霖（Rick Wu）與樂寫夥伴一起，把文字的現場說給你聽。",
+      "inLanguage": [
+        "zh-Hant",
+        "en"
+      ],
+      "isPartOf": {
+        "@id": "https://travelrick.github.io/#website"
+      },
+      "about": {
+        "@id": "https://travelrick.github.io/#rick-wu"
+      },
+      "mainEntity": {
+        "@id": "https://travelrick.github.io/#rick-wu"
+      }
+    }
+  ]
+}
+</script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&amp;family=Noto+Serif+TC:wght@600;700;900&amp;display=swap" rel="stylesheet"/>
+<style>
+      button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height: 2.25rem; }
+      body { padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)); }
+    </style>
+<style>
+      :root {
+        color-scheme: light dark;
+        --bg: #f2f5f3;
+        --bg-raise: #ffffff;
+        --ink: #1c2420;
+        --ink-soft: #46524b;
+        --muted: #6d7a72;
+        --line: #d7ded9;
+        --line-strong: #b9c6bd;
+        --brick: #b23a26;
+        --brick-soft: #f6e3de;
+        --teal: #175e4b;
+        --teal-soft: #ddebe4;
+        --gold: #9a6b1e;
+        --gold-soft: #f1e7cf;
+        --shadow: 0 10px 30px rgba(23, 46, 36, .10);
+        --radius: 14px;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0f1512;
+          --bg-raise: #182019;
+          --ink: #e9efea;
+          --ink-soft: #bcc8bf;
+          --muted: #8b9a90;
+          --line: #2b3830;
+          --line-strong: #3d4f44;
+          --brick: #e0705a;
+          --brick-soft: #3a231d;
+          --teal: #6fc3a5;
+          --teal-soft: #1d3229;
+          --gold: #d9b26a;
+          --gold-soft: #33291a;
+          --shadow: 0 10px 30px rgba(0,0,0,.45);
+        }
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+      body {
+        margin: 0; background: var(--bg); color: var(--ink);
+        font-family: "Noto Sans TC", system-ui, sans-serif;
+        font-size: 16px; line-height: 1.75; -webkit-font-smoothing: antialiased;
+      }
+      .serif { font-family: "Noto Serif TC", serif; }
+      a { color: var(--teal); text-underline-offset: 3px; }
+      a:hover { color: var(--brick); }
+      .wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+      :focus-visible { outline: 2px solid var(--brick); outline-offset: 2px; }
+
+      /* ---------- top nav ---------- */
+      .topnav {
+        position: sticky; top: 0; z-index: 50; background: var(--bg);
+        border-bottom: 1px solid var(--line);
+      }
+      .topnav .wrap { display: flex; gap: 4px; overflow-x: auto; padding-top: 6px; padding-bottom: 6px; scrollbar-width: none; }
+      .topnav .wrap::-webkit-scrollbar { display: none; }
+      .topnav a {
+        white-space: nowrap; text-decoration: none; font-size: .87rem; font-weight: 700;
+        color: var(--ink-soft); padding: 6px 8px; border-radius: 999px; display: inline-flex; align-items: center; min-height: 2.25rem;
+      }
+      .topnav a:hover { color: var(--brick); background: var(--bg-raise); }
+      .topnav a[data-view="ted"]:not(.active) { color: var(--brick); box-shadow: inset 0 0 0 1.5px var(--brick); }
+      .topnav a[data-view="ted"]:not(.active):hover { background: var(--brick-soft); }
+      .topnav a.active { background: var(--teal); color: #fff; }
+      @media (prefers-color-scheme: dark) { .topnav a.active { color: #0f1512; } }
+      .topnav a.active:hover { color: #fff; background: var(--teal); }
+      @media (prefers-color-scheme: dark) { .topnav a.active:hover { color: #0f1512; } }
+      @media (max-width: 640px) {
+        .topnav .wrap { flex-wrap: wrap; overflow-x: visible; }
+        .topnav a { padding: 4px 10px; font-size: .85rem; }
+      }
+
+      /* ---------- paged views (split long page) ---------- */
+      .view-panel { display: none; }
+      .view-panel.active { display: block; animation: viewIn .28s ease both; }
+      header.view-panel.active { display: block; }
+      @keyframes viewIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+      @media (prefers-reduced-motion: reduce) { .view-panel.active { animation: none; } }
+      .home-nav { margin-top: 36px; padding-bottom: 8px; }
+      .home-nav h2 { font-size: 1.35rem; margin-bottom: 6px; }
+      .home-nav .hn-desc { color: var(--ink-soft); margin: 0 0 18px; font-size: .95rem; }
+      .hn-grid { margin-top: 18px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+      .hn-card { display: flex; flex-direction: column; text-decoration: none; color: var(--ink); background: var(--bg-raise); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; box-shadow: var(--shadow); }
+      .hn-card:hover { border-color: var(--brick); color: var(--ink); }
+      .hn-media { position: relative; display: block; aspect-ratio: 16 / 10; overflow: hidden; background: var(--teal-soft); }
+      .hn-media > img { width: 100%; height: 100%; object-fit: cover; display: block; filter: saturate(1.04) contrast(1.02); transition: transform .45s ease; }
+      .hn-card:hover .hn-media > img { transform: scale(1.035); }
+      @media (prefers-reduced-motion: reduce) { .hn-media > img { transition: none; } .hn-card:hover .hn-media > img { transform: none; } }
+      .hn-media .hn-no { position: absolute; top: 10px; left: 10px; font-family: "Noto Serif TC", serif; font-weight: 900; font-size: .85rem; color: #fff; background: rgba(18, 26, 22, .62); border-radius: 999px; width: 30px; height: 30px; display: inline-flex; align-items: center; justify-content: center; backdrop-filter: blur(2px); }
+      .hn-media.covers { display: flex; }
+      .hn-media.covers img { flex: 1 1 0; min-width: 0; height: 100%; object-fit: cover; object-position: top center; display: block; filter: saturate(1.04) contrast(1.02); }
+      .hn-media.covers img + img { border-left: 2px solid var(--bg-raise); }
+      .hn-cover-art { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; background: linear-gradient(180deg, rgba(10, 18, 20, .18), rgba(10, 18, 20, .42)); color: #fff; text-align: center; }
+      .hn-cover-art .ca-t { font-family: "Noto Serif TC", serif; font-weight: 900; font-size: 1.7rem; letter-spacing: .14em; text-indent: .14em; text-shadow: 0 2px 14px rgba(0,0,0,.55); line-height: 1.2; }
+      .hn-cover-art .ca-s { font-size: .72rem; font-weight: 700; letter-spacing: .42em; text-indent: .42em; text-shadow: 0 1px 8px rgba(0,0,0,.6); }
+      .hn-wave { display: inline-flex; align-items: center; gap: 3px; height: 22px; }
+      .hn-wave i { width: 3px; border-radius: 2px; background: #fff; box-shadow: 0 1px 6px rgba(0,0,0,.5); }
+      .hn-media.ted-art { background: radial-gradient(120% 140% at 18% 0%, #2c4a44 0%, #16241f 55%, #0e1713 100%); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; color: #f3ead8; text-align: center; padding: 16px; }
+      .hn-media.ted-art .ta-t { font-family: "Noto Serif TC", serif; font-weight: 900; font-size: 1.85rem; letter-spacing: .12em; text-indent: .12em; line-height: 1.25; }
+      .hn-media.ted-art .ta-s { font-size: .72rem; font-weight: 700; letter-spacing: .34em; text-indent: .34em; color: #d8b978; }
+      .hn-media.ted-art .ta-rule { width: 44px; height: 2px; background: #b5502f; border-radius: 2px; }
+      .hn-body { display: block; padding: 16px 20px 18px; }
+      .hn-card .hn-t { display: block; font-family: "Noto Serif TC", serif; font-weight: 900; font-size: 1.12rem; margin: 0 0 4px; }
+      .hn-card .hn-d { display: block; font-size: .88rem; color: var(--ink-soft); line-height: 1.6; }
+      .hn-card .hn-arrow { display: block; margin-top: 10px; font-size: .85rem; font-weight: 700; color: var(--teal); }
+      .panel-nav { display: flex; flex-wrap: wrap; gap: 10px; justify-content: space-between; align-items: center; margin-top: 36px; padding: 18px 0 6px; border-top: 1px solid var(--line); }
+      .panel-nav .pn-btn { display: inline-flex; align-items: center; min-height: 2.6rem; padding: 6px 16px; border-radius: 999px; border: 1px solid var(--line-strong); background: var(--bg-raise); color: var(--ink); text-decoration: none; font-weight: 700; font-size: .9rem; cursor: pointer; font-family: inherit; }
+      .panel-nav .pn-btn:hover { border-color: var(--brick); color: var(--brick); }
+      .panel-nav .pn-btn.primary { background: var(--teal); border-color: var(--teal); color: #fff; }
+      @media (prefers-color-scheme: dark) { .panel-nav .pn-btn.primary { color: #0f1512; } }
+      .panel-nav .pn-home { color: var(--muted); font-size: .88rem; }
+      @media (min-width: 901px) { .hn-card:last-child { grid-column: 2; } }
+      @media (max-width: 900px) { .hn-grid { grid-template-columns: repeat(2, 1fr); } }
+      @media (max-width: 640px) { .hn-grid { grid-template-columns: 1fr; } .panel-nav { justify-content: stretch; } .panel-nav .pn-btn { flex: 1 1 auto; justify-content: center; } }
+
+      /* ---------- hero ---------- */
+      .hero { padding: 44px 0 0; }
+      .hero-grid { display: grid; grid-template-columns: 1.05fr .95fr; gap: 36px; align-items: center; }
+      .hero h1 { font-family: "Noto Serif TC", serif; font-weight: 900; font-size: clamp(2.2rem, 5.2vw, 3.45rem); line-height: 1.22; margin: 0 0 6px; }
+      .hero h1 .turn { color: var(--brick); }
+      .hero h1 .nb { white-space: nowrap; }
+      .hero .sub { font-family: "Noto Serif TC", serif; font-size: clamp(1.05rem, 2.4vw, 1.3rem); color: var(--ink-soft); margin: 0 0 18px; line-height: 1.6; }
+      .hero p.lede { color: var(--ink-soft); margin: 0 0 22px; max-width: 34em; }
+      .hero-meta { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 26px; }
+      .chip { display: inline-flex; align-items: center; min-height: 2rem; padding: 2px 12px; border: 1px solid var(--line-strong); border-radius: 999px; font-size: .85rem; color: var(--ink-soft); background: var(--bg-raise); }
+      .chip b { color: var(--ink); font-weight: 700; margin-right: 4px; }
+      .hero-cta { display: flex; flex-wrap: wrap; gap: 10px; }
+      .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 2.75rem; padding: 8px 20px; border-radius: 10px; font-weight: 700; font-size: .95rem; text-decoration: none; cursor: pointer; border: 1px solid var(--teal); background: var(--teal); color: #fff; font-family: inherit; }
+      .btn.ghost { background: transparent; color: var(--teal); }
+      @media (prefers-color-scheme: dark) { .btn { color: #0f1512; } .btn.ghost { color: var(--teal); } }
+      .btn:hover { filter: brightness(1.07); color: #fff; }
+      .btn.ghost:hover { color: var(--brick); border-color: var(--brick); filter: none; }
+      .hero-photo { margin: 0; }
+      .hero-photo img { width: 100%; height: 100%; min-height: 320px; max-height: 460px; object-fit: cover; border-radius: var(--radius); display: block; box-shadow: var(--shadow); }
+      .hero-photo figcaption { margin-top: 8px; font-size: .8rem; color: var(--muted); }
+
+      /* ---------- home: big-number cards ---------- */
+      .hero-motto { font-family: "Noto Serif TC", serif; font-weight: 700; font-size: 1.12rem; color: var(--brick); margin: 0 0 26px; }
+      .home-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 44px; }
+      .hstat { background: var(--bg-raise); border: 1px solid var(--line); border-top: 3px solid var(--brick); border-radius: var(--radius); box-shadow: var(--shadow); padding: 22px 20px 18px; }
+      .hstat:nth-child(2) { border-top-color: var(--teal); }
+      .hstat:nth-child(3) { border-top-color: var(--gold); }
+      .hstat:nth-child(4) { border-top-color: var(--teal); }
+      .hstat .num { font-family: "Noto Serif TC", serif; font-weight: 900; font-size: clamp(2.3rem, 4.6vw, 3.2rem); line-height: 1.05; }
+      .hstat .num small { font-size: .42em; font-weight: 700; color: var(--ink-soft); margin-left: 3px; }
+      .hstat .lbl { font-weight: 700; margin-top: 8px; font-size: .98rem; }
+      .hstat .sub-lbl { font-size: .82rem; color: var(--muted); line-height: 1.55; margin-top: 2px; }
+      @media (max-width: 640px) { .home-stats { grid-template-columns: repeat(2, 1fr); gap: 10px; margin-top: 34px; } .hstat { padding: 16px 14px 14px; } }
+
+      /* ---------- home: five capacities as cards ---------- */
+      .five-powers { margin-top: 52px; }
+      .five-powers h2 { font-size: clamp(1.6rem, 3.8vw, 2.15rem); }
+      .five-powers h2 .turn { color: var(--brick); }
+      .fp-cards { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; margin-top: 22px; }
+      .fp-card { display: flex; flex-direction: column; background: var(--bg-raise); border: 1px solid var(--line); border-top: 3px solid var(--brick); border-radius: var(--radius); box-shadow: var(--shadow); padding: 18px 18px 16px; }
+      .fp-card:nth-child(2), .fp-card:nth-child(5) { border-top-color: var(--teal); }
+      .fp-card:nth-child(3) { border-top-color: var(--gold); }
+      .fp-card .fp-no { font-family: "Noto Serif TC", serif; font-weight: 900; color: var(--brick); font-size: .9rem; }
+      .fp-card:nth-child(2) .fp-no, .fp-card:nth-child(5) .fp-no { color: var(--teal); }
+      .fp-card:nth-child(3) .fp-no { color: var(--gold); }
+      .fp-card .fp-name { font-family: "Noto Serif TC", serif; font-weight: 900; font-size: 1.55rem; line-height: 1.25; margin-top: 6px; }
+      .fp-card .fp-en { font-weight: 700; font-size: .66rem; letter-spacing: .16em; color: var(--muted); margin-top: 3px; }
+      html[lang="en"] .fp-card .fp-name { font-size: 1.28rem; }
+      html[lang="en"] .fp-card .fp-en { display: none; }
+      .fp-card .fp-proof { margin: auto 0 0; padding-top: 16px; font-size: .87rem; font-weight: 700; color: var(--teal); line-height: 1.6; }
+      @media (max-width: 900px) {
+        .fp-cards { grid-template-columns: repeat(6, 1fr); }
+        .fp-card { grid-column: span 2; }
+        .fp-card:nth-child(4), .fp-card:nth-child(5) { grid-column: span 3; }
+      }
+      @media (max-width: 560px) {
+        .fp-cards { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+        .fp-card { grid-column: auto; padding: 15px 14px 13px; }
+        .fp-card:nth-child(4) { grid-column: auto; }
+        .fp-card:nth-child(5) { grid-column: span 2; }
+        .fp-card .fp-name { font-size: 1.35rem; }
+      }
+
+      /* ---------- home: twenty-year timeline ---------- */
+      .tl-home { margin-top: 52px; }
+      .tl-home h3 { font-family: "Noto Serif TC", serif; font-weight: 900; font-size: clamp(1.3rem, 3vw, 1.7rem); margin: 0 0 26px; }
+      .tl-home h3 .turn { color: var(--brick); }
+      .tl-track { position: relative; display: grid; grid-template-columns: repeat(5, 1fr); }
+      .tl-track::before { content: ""; position: absolute; top: 6px; left: 10%; right: 10%; height: 2px; background: var(--line-strong); }
+      .tl-item { position: relative; text-align: center; padding: 0 10px; }
+      .tl-dot { display: block; width: 14px; height: 14px; border-radius: 50%; background: var(--bg); border: 3px solid var(--teal); margin: 0 auto; position: relative; z-index: 1; }
+      .tl-item:first-child .tl-dot { border-color: var(--brick); }
+      .tl-item:last-child .tl-dot { border-color: var(--brick); background: var(--brick); }
+      .tl-year { display: block; font-family: "Noto Serif TC", serif; font-weight: 900; font-size: 1.35rem; color: var(--teal); margin-top: 12px; line-height: 1.2; }
+      .tl-item:first-child .tl-year, .tl-item:last-child .tl-year { color: var(--brick); }
+      .tl-label { display: block; font-size: .88rem; color: var(--ink-soft); line-height: 1.6; margin-top: 4px; }
+      @media (max-width: 640px) {
+        .tl-track { display: block; }
+        .tl-track::before { top: 8px; bottom: 8px; left: 6px; right: auto; width: 2px; height: auto; }
+        .tl-item { display: flex; gap: 18px; text-align: left; padding: 10px 0; align-items: baseline; }
+        .tl-dot { flex: 0 0 14px; margin: 0; transform: translateY(2px); }
+        .tl-year { margin-top: 0; min-width: 3.4em; }
+        .tl-label { margin-top: 0; }
+      }
+      .fp-close { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 20px; margin-top: 30px; }
+      .fp-close p { font-family: "Noto Serif TC", serif; font-weight: 700; font-size: 1.08rem; margin: 0; }
+      .stats { display: grid; grid-template-columns: repeat(5, 1fr); margin: 40px 0 0; border-top: 2px solid var(--ink); border-bottom: 1px solid var(--line); }
+      .stat { padding: 18px 14px 16px; border-right: 1px solid var(--line); }
+      .stat:last-child { border-right: none; }
+      .stat .num { font-family: "Noto Serif TC", serif; font-weight: 900; font-size: clamp(1.5rem, 3.4vw, 2.2rem); line-height: 1.1; }
+      .stat .num small { font-size: .55em; font-weight: 700; }
+      .stat .lbl { font-size: .82rem; color: var(--muted); margin-top: 4px; line-height: 1.5; }
+
+      /* ---------- sections ---------- */
+      section { padding: 56px 0 8px; }
+      .sec-head { display: flex; align-items: baseline; gap: 16px; margin-bottom: 8px; }
+      .sec-no { font-family: "Noto Serif TC", serif; font-weight: 900; color: var(--brick); font-size: 1rem; border: 1.5px solid var(--brick); border-radius: 50%; width: 34px; height: 34px; flex: 0 0 34px; display: inline-flex; align-items: center; justify-content: center; transform: translateY(6px); }
+      h2 { font-family: "Noto Serif TC", serif; font-weight: 900; font-size: clamp(1.5rem, 3.6vw, 2rem); margin: 0; line-height: 1.3; }
+      .sec-desc { color: var(--ink-soft); max-width: 46em; margin: 6px 0 26px 50px; }
+      @media (max-width: 640px) { .sec-desc { margin-left: 0; } }
+      .card { background: var(--bg-raise); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); }
+
+      /* ---------- about ---------- */
+      .about-grid { display: grid; grid-template-columns: 1.2fr .8fr; gap: 22px; align-items: start; }
+      .about-main { padding: 26px 28px; }
+      .about-main p { margin: 0 0 14px; color: var(--ink-soft); }
+      .about-main p b { color: var(--ink); }
+      .about-main .motto { font-family: "Noto Serif TC", serif; font-weight: 900; font-size: 1.35rem; color: var(--ink); margin-bottom: 16px; }
+      .about-main .motto .turn { color: var(--brick); }
+      .roles { padding: 22px 24px; }
+      .roles h3 { margin: 0 0 12px; font-size: 1rem; }
+      .roles ul { list-style: none; margin: 0; padding: 0; }
+      .roles li { padding: 9px 0; border-top: 1px solid var(--line); font-size: .93rem; color: var(--ink-soft); }
+      .roles li:first-child { border-top: none; padding-top: 0; }
+      .roles li b { color: var(--ink); display: block; font-size: .98rem; }
+      .travel { margin-top: 22px; padding: 24px 26px; }
+      .travel h3 { margin: 0 0 4px; font-family: "Noto Serif TC", serif; font-size: 1.15rem; }
+      .travel p.note { margin: 0 0 14px; font-size: .85rem; color: var(--muted); }
+      .travel ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 0 28px; }
+      .travel li { display: flex; gap: 12px; padding: 7px 0; border-bottom: 1px dashed var(--line); font-size: .92rem; color: var(--ink-soft); }
+      .travel li .ty { font-family: "Noto Serif TC", serif; font-weight: 900; color: var(--teal); white-space: nowrap; }
+      details.speeches { margin-top: 22px; padding: 6px 26px 18px; }
+      details.speeches summary { cursor: pointer; font-weight: 700; padding: 14px 0 6px; font-size: 1rem; }
+      details.speeches summary span { color: var(--muted); font-weight: 400; font-size: .88rem; }
+      details.speeches ol { margin: 8px 0 0; padding-left: 1.4em; color: var(--ink-soft); font-size: .92rem; }
+      details.speeches li { margin-bottom: 5px; }
+
+      /* ---------- library ---------- */
+      .lib-controls { padding: 20px 22px; margin-bottom: 18px; }
+      .lib-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+      .lib-row + .lib-row { margin-top: 12px; }
+      .lib-search { flex: 1 1 240px; display: flex; }
+      .lib-search input { flex: 1; min-height: 2.75rem; padding: 8px 14px; border: 1px solid var(--line-strong); border-radius: 10px; font: inherit; font-size: .95rem; background: var(--bg); color: var(--ink); }
+      select.lib-sel { min-height: 2.75rem; padding: 8px 10px; border: 1px solid var(--line-strong); border-radius: 10px; font: inherit; font-size: .92rem; background: var(--bg); color: var(--ink); }
+      .src-chip { border: 1px solid var(--line-strong); background: var(--bg); color: var(--ink-soft); border-radius: 999px; padding: 6px 14px; font: inherit; font-size: .88rem; font-weight: 700; cursor: pointer; min-height: 2.5rem; }
+      .src-chip[aria-pressed="true"] { background: var(--teal); border-color: var(--teal); color: #fff; }
+      @media (prefers-color-scheme: dark) { .src-chip[aria-pressed="true"] { color: #0f1512; } }
+      .src-chip .cnt { font-weight: 400; opacity: .75; font-size: .82em; margin-left: 4px; }
+      .active-bar { display: none; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 14px; font-size: .88rem; }
+      .active-bar.show { display: flex; }
+      .active-bar .ab-label { color: var(--muted); font-weight: 700; }
+      .fchip { display: inline-flex; align-items: center; gap: 6px; background: var(--brick-soft); color: var(--brick); border: 1px solid var(--brick); border-radius: 999px; padding: 3px 6px 3px 12px; font-weight: 700; min-height: 2rem; }
+      .fchip button { border: none; background: transparent; color: inherit; font: inherit; font-weight: 900; cursor: pointer; min-height: 1.6rem; min-width: 1.6rem; padding: 0; line-height: 1; }
+      .clear-all { border: none; background: transparent; color: var(--teal); font: inherit; font-weight: 700; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; min-height: 2rem; padding: 0 4px; }
+      .lib-count { color: var(--muted); font-size: .9rem; margin: 0 0 14px; }
+      .lib-count b { color: var(--ink); }
+      .lib-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+      .work { display: flex; flex-direction: column; padding: 0; overflow: hidden; text-decoration: none; color: var(--ink); }
+      .work .w-media { display: block; aspect-ratio: 16 / 9; overflow: hidden; background: var(--teal-soft); flex: 0 0 auto; }
+      .work .w-media img { width: 100%; height: 100%; object-fit: cover; display: block; }
+      .work .w-media img[src$="book-green.jpg"], .work .w-media img[src$="lib-cowrite-book4.jpg"], .work .w-media img[src$="lib-cowrite-museum.jpg"], .work .w-media img[src$="lib-pixnet-turkey-march.jpg"] { object-fit: contain; background: #fff; }
+      .work .w-art { height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; color: #fff; text-align: center; padding: 14px; background: linear-gradient(135deg, #175e4b, #2c7a5f); }
+      .work .w-art .wa-cat { font-family: "Noto Serif TC", serif; font-weight: 900; font-size: 1.35rem; letter-spacing: .08em; line-height: 1.35; text-shadow: 0 1px 8px rgba(0,0,0,.35); }
+      .work .w-art .wa-src { font-size: .72rem; font-weight: 700; letter-spacing: .28em; text-indent: .28em; opacity: .88; }
+      .work .w-art.art-pixnet { background: linear-gradient(135deg, #175e4b, #3a8a6d); }
+      .work .w-art.art-businesstoday { background: linear-gradient(135deg, #8a5a16, #b23a26); }
+      .work .w-art.art-cowrite { background: linear-gradient(135deg, #14532d, #2c7a5f); }
+      .work .w-art.art-wind30 { background: linear-gradient(135deg, #274156, #175e4b); }
+      .work .w-body { display: flex; flex-direction: column; flex: 1; padding: 16px 18px 16px; }
+      .work .w-read { color: var(--teal); font-weight: 700; }
+      .about-portrait { margin: 4px auto 22px; max-width: 414px; }
+      .about-portrait .ap-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+      .about-portrait img { width: 100%; max-width: 200px; margin: 0 auto; aspect-ratio: 1 / 1; height: auto; object-fit: cover; border-radius: 14px; display: block; box-shadow: var(--shadow); }
+      .about-portrait figcaption { font-size: .85rem; color: var(--muted); margin-top: 8px; line-height: 1.65; }
+      .about-portrait figcaption b { color: var(--ink); font-family: "Noto Serif TC", serif; font-size: 1rem; }
+      @media (max-width: 640px) { .about-portrait .ap-grid { grid-template-columns: 1fr; } .about-portrait img { max-width: 200px; margin: 0 auto; } .about-portrait .ap-side { display: none; } }
+      .photo-link { display: block; position: relative; text-decoration: none; color: inherit; }
+      .photo-link:hover { color: inherit; }
+      .photo-link img { transition: filter .25s ease; }
+      .photo-link:hover img { filter: brightness(1.05); }
+      .ph-hint { position: absolute; top: 10px; right: 10px; z-index: 2; background: rgba(18,26,22,.72); color: #fff; font-size: .78rem; font-weight: 700; padding: 4px 12px; border-radius: 999px; backdrop-filter: blur(2px); }
+      .guide-link, .prog-link { display: block; text-decoration: none; color: var(--ink); }
+      .guide-link:hover, .prog-link:hover { border-color: var(--brick); color: var(--ink); }
+      .guide-link .more, .prog-link .read-more { display: inline-block; margin-top: 10px; font-weight: 700; font-size: .88rem; color: var(--teal); }
+      .wind-cta { display: flex; flex-wrap: wrap; gap: 10px; margin: 18px 0 4px; }
+      .work:hover { border-color: var(--brick); color: var(--ink); }
+      .work .w-top { display: flex; gap: 8px; align-items: center; font-size: .78rem; color: var(--muted); margin-bottom: 8px; flex-wrap: wrap; }
+      .work .w-src { font-weight: 700; padding: 2px 9px; border-radius: 999px; background: var(--teal-soft); color: var(--teal); }
+      .work .w-src.bt { background: var(--gold-soft); color: var(--gold); }
+      .work .w-type { font-weight: 700; padding: 2px 9px; border-radius: 999px; border: 1.5px solid currentColor; }
+      .work .w-type.personal { color: var(--brick); }
+      .work .w-type.team { color: var(--teal); }
+      .type-note { font-size: .88rem; color: var(--ink-soft); background: var(--bg); border: 1px dashed var(--line-strong); border-radius: 10px; padding: 10px 14px; margin-top: 12px; line-height: 1.65; }
+      .type-note b.personal { color: var(--brick); }
+      .type-note b.team { color: var(--teal); }
+      .type-tag { display: inline-block; font-size: .78rem; font-weight: 700; padding: 2px 10px; border-radius: 999px; border: 1.5px solid currentColor; margin-bottom: 8px; }
+      .type-tag.personal { color: var(--brick); }
+      .type-tag.team { color: var(--teal); }
+      .work h3 { margin: 0 0 8px; font-size: 1rem; line-height: 1.55; font-weight: 700; }
+      .work p { margin: 0; font-size: .87rem; color: var(--ink-soft); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+      .work .w-foot { margin-top: auto; padding-top: 12px; font-size: .8rem; color: var(--muted); display: flex; justify-content: space-between; gap: 8px; }
+      .lib-more { text-align: center; margin-top: 22px; }
+      .lib-empty { padding: 34px 22px; text-align: center; color: var(--muted); display: none; }
+      .random-box { margin-top: 18px; padding: 20px 22px; display: none; }
+      .random-box.show { display: block; }
+      .random-box .r-label { font-size: .8rem; font-weight: 700; color: var(--brick); margin-bottom: 6px; }
+      .random-box a { font-family: "Noto Serif TC", serif; font-weight: 700; font-size: 1.15rem; text-decoration: none; }
+      .random-box p { margin: 6px 0 0; color: var(--ink-soft); font-size: .92rem; }
+
+      /* ---------- photos ---------- */
+      .photo-grid { display: grid; gap: 18px; margin-top: 26px; }
+      .photo-grid.c2 { grid-template-columns: 1fr 1fr; }
+      .photo-grid.c3 { grid-template-columns: repeat(3, 1fr); }
+      .photo-grid.c4 { grid-template-columns: repeat(2, 1fr); }
+      .photo-grid figure { margin: 0; }
+      .photo-grid img { width: 100%; height: 250px; object-fit: cover; border-radius: 14px; display: block; box-shadow: var(--shadow); }
+      .photo-grid.c3 img { height: 230px; }
+      .photo-grid figcaption { font-size: .82rem; color: var(--muted); margin-top: 7px; line-height: 1.6; }
+      .photo-wide { margin: 26px 0 0; }
+      .photo-wide img { width: 100%; height: 380px; object-fit: cover; border-radius: 14px; display: block; box-shadow: var(--shadow); }
+      .photo-wide figcaption { font-size: .82rem; color: var(--muted); margin-top: 7px; line-height: 1.6; }
+      @media (max-width: 640px) {
+        .photo-grid.c2, .photo-grid.c3, .photo-grid.c4 { grid-template-columns: 1fr; }
+        .photo-grid img, .photo-grid.c3 img { height: 220px; }
+        .photo-wide img { height: 240px; }
+      }
+      /* home book strip */
+      .home-books { margin-top: 34px; }
+      .home-books h2 { font-size: 1.35rem; margin-bottom: 6px; }
+      .home-books .hb-desc { color: var(--ink-soft); margin: 0 0 16px; font-size: .95rem; }
+      .hb-grid { margin-top: 18px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+      .hb-card { display: block; text-decoration: none; color: var(--ink); background: var(--bg-raise); border: 1px solid var(--line); border-radius: 14px; padding: 12px; box-shadow: var(--shadow); }
+      .hb-card:hover { border-color: var(--brick); color: var(--ink); }
+      .hb-card img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 9px; display: block; }
+      .hb-card .hb-t { display: block; font-weight: 700; font-size: .92rem; margin-top: 10px; line-height: 1.5; }
+      .hb-card .hb-y { display: block; font-size: .8rem; color: var(--muted); margin-top: 2px; }
+      @media (max-width: 640px) { .hb-grid { grid-template-columns: repeat(2, 1fr); } }
+
+      /* ---------- books ---------- */
+      .books { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+      .book { padding: 20px 22px; display: flex; gap: 18px; }
+      .book .cover { flex: 0 0 108px; }
+      .book .cover img { width: 108px; height: 152px; object-fit: cover; border-radius: 8px; display: block; box-shadow: 0 6px 18px rgba(23,46,36,.18); border: 1px solid var(--line); }
+      @media (max-width: 640px) { .book { flex-wrap: wrap; } .book .cover { flex-basis: 92px; } .book .cover img { width: 92px; height: 130px; } }
+      .book .yr { font-family: "Noto Serif TC", serif; font-weight: 900; font-size: 1.6rem; color: var(--brick); line-height: 1.15; white-space: nowrap; }
+      .book h3 { margin: 0 0 4px; font-family: "Noto Serif TC", serif; font-size: 1.08rem; line-height: 1.5; }
+      .book p { margin: 0; font-size: .88rem; color: var(--ink-soft); }
+      .book .isbn { font-size: .8rem; color: var(--muted); margin-top: 6px; }
+      .book .buy { margin-top: 10px; display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: .86rem; font-weight: 700; }
+      .books-sub { font-family: "Noto Serif TC", serif; font-weight: 900; font-size: 1.25rem; margin: 30px 0 14px; }
+      .books-sub:first-of-type { margin-top: 4px; }
+      .personal-books { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+      .pbook { padding: 20px 22px; display: flex; flex-direction: column; }
+      .pbook .cover { margin-bottom: 14px; }
+      .pbook .cover img { width: 100%; aspect-ratio: 5 / 7; object-fit: cover; object-position: top; border-radius: 8px; display: block; box-shadow: 0 6px 18px rgba(23,46,36,.18); border: 1px solid var(--line); background: #fff; }
+      .pbook .yr { font-family: "Noto Serif TC", serif; font-weight: 900; font-size: 1.35rem; color: var(--brick); line-height: 1.15; }
+      .pbook h3 { margin: 2px 0 4px; font-family: "Noto Serif TC", serif; font-size: 1.08rem; line-height: 1.5; }
+      .pbook p { margin: 0; font-size: .88rem; color: var(--ink-soft); }
+      .pbook .isbn { font-size: .8rem; color: var(--muted); margin-top: 6px; }
+      .pbook .buy { margin-top: 10px; font-size: .86rem; font-weight: 700; }
+      .pbook .type-tag { align-self: flex-start; }
+      .hb-card img.contain { object-fit: contain; background: #fff; }
+      @media (max-width: 640px) {
+        .personal-books { grid-template-columns: 1fr; }
+        .pbook .cover img { width: min(240px, 72%); margin: 0 auto; }
+      }
+      .shelf { margin-top: 22px; padding: 22px 26px; }
+      .shelf h3 { margin: 0 0 10px; font-size: 1rem; }
+      .shelf ol { margin: 0; padding-left: 1.4em; color: var(--ink-soft); font-size: .94rem; columns: 2; column-gap: 36px; }
+      .shelf li { margin-bottom: 6px; break-inside: avoid; }
+      .shelf li b { color: var(--ink); }
+      .shelf p { margin: 12px 0 0; font-size: .9rem; color: var(--ink-soft); }
+
+      /* ---------- programs / zones ---------- */
+      .zone-lede { padding: 26px 28px; margin-bottom: 18px; }
+      .zone-lede .big { font-family: "Noto Serif TC", serif; font-weight: 900; font-size: clamp(1.25rem, 3vw, 1.6rem); line-height: 1.5; margin: 0 0 10px; }
+      .zone-lede p { margin: 0; color: var(--ink-soft); }
+      .prog-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+      .prog { padding: 20px 22px; }
+      .prog h3 { margin: 0 0 8px; font-size: 1.05rem; font-family: "Noto Serif TC", serif; }
+      .prog p { margin: 0; font-size: .9rem; color: var(--ink-soft); }
+      .prog .since { font-size: .78rem; font-weight: 700; color: var(--gold); }
+      .timeline { margin-top: 18px; padding: 22px 26px; }
+      .timeline h3 { margin: 0 0 12px; font-size: 1rem; }
+      .timeline ul { list-style: none; margin: 0; padding: 0; }
+      .timeline li { display: flex; gap: 14px; padding: 8px 0; border-top: 1px solid var(--line); font-size: .93rem; color: var(--ink-soft); }
+      .timeline li:first-child { border-top: none; }
+      .timeline .ty { font-family: "Noto Serif TC", serif; font-weight: 900; color: var(--teal); white-space: nowrap; }
+      .people { margin-top: 18px; display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+      .people .card { padding: 20px 22px; }
+      .people h3 { margin: 0 0 10px; font-size: 1rem; }
+      .people ul { margin: 0; padding-left: 1.2em; color: var(--ink-soft); font-size: .92rem; }
+      .people li { margin-bottom: 6px; }
+      .people li b { color: var(--ink); }
+
+      /* ---------- gongyi (公益學習網) ---------- */
+      .stats.gongyi-stats { grid-template-columns: repeat(4, 1fr); margin: 26px 0 30px; }
+      .g-sub { font-family: "Noto Serif TC", serif; font-weight: 900; font-size: 1.25rem; margin: 34px 0 6px; }
+      .g-sub-desc { color: var(--ink-soft); margin: 0 0 16px; max-width: 46em; font-size: .95rem; }
+      .flow { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+      .flow .step { padding: 20px 22px; position: relative; }
+      .flow .step .fy { font-family: "Noto Serif TC", serif; font-weight: 900; font-size: 1.5rem; color: var(--brick); line-height: 1.15; }
+      .flow .step h3 { margin: 4px 0 8px; font-family: "Noto Serif TC", serif; font-size: 1.05rem; }
+      .flow .step p { margin: 0; font-size: .9rem; color: var(--ink-soft); }
+      .guide .more { display: inline-block; margin-top: 10px; font-weight: 700; font-size: .88rem; }
+      .g-cta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+      .g-sources { margin-top: 18px; padding: 20px 26px; }
+      .g-sources h3 { margin: 0 0 10px; font-size: 1rem; }
+      .g-sources ul { margin: 0; padding-left: 1.2em; color: var(--ink-soft); font-size: .93rem; }
+      .g-sources li { margin-bottom: 6px; }
+      @media (max-width: 900px) { .stats.gongyi-stats { grid-template-columns: repeat(2, 1fr); } .flow { grid-template-columns: 1fr; } }
+
+      /* ---------- podcast ---------- */
+      .pod-head { display: flex; flex-wrap: wrap; gap: 18px; align-items: center; justify-content: space-between; padding: 22px 26px; margin-bottom: 14px; }
+      .pod-head .pt { font-family: "Noto Serif TC", serif; font-weight: 900; font-size: 1.3rem; }
+      .pod-head p { margin: 4px 0 0; color: var(--ink-soft); font-size: .92rem; max-width: 40em; }
+      .eps { list-style: none; margin: 0; padding: 0; }
+      .eps li { display: flex; gap: 14px; align-items: baseline; padding: 11px 4px; border-bottom: 1px solid var(--line); }
+      .eps li:last-child { border-bottom: none; }
+      .eps .ep { font-weight: 900; font-family: "Noto Serif TC", serif; color: var(--brick); white-space: nowrap; font-size: .9rem; min-width: 3.2em; }
+      .eps .et { font-weight: 700; }
+      .eps .et a { color: var(--ink); text-decoration: none; }
+      .eps .et a:hover { color: var(--brick); text-decoration: underline; }
+      .eps .eg { display: block; font-weight: 400; font-size: .85rem; color: var(--muted); }
+      .eps .ed { margin-left: auto; white-space: nowrap; font-size: .84rem; color: var(--muted); }
+
+      /* ---------- wind30 ---------- */
+      .guide-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+      .guide { padding: 20px 22px; }
+      .guide h3 { margin: 0 0 6px; font-family: "Noto Serif TC", serif; font-size: 1.08rem; }
+      .guide p { margin: 0 0 8px; font-size: .9rem; color: var(--ink-soft); }
+      .guide .price { font-weight: 700; color: var(--teal); font-size: .93rem; }
+      .guide .free { display: inline-block; margin-top: 6px; background: var(--gold-soft); color: var(--gold); font-weight: 700; font-size: .82rem; border-radius: 999px; padding: 3px 12px; }
+
+      /* ---------- ted ---------- */
+      .ted { display: grid; grid-template-columns: 1.15fr .85fr; gap: 24px; align-items: start; padding: 24px; }
+      .ted-photo { margin: 16px 0 0; }
+      .ted-photo img { width: 100%; height: 300px; object-fit: cover; object-position: center 62%; border-radius: 10px; display: block; box-shadow: var(--shadow); }
+      .ted-photo figcaption { font-size: .82rem; color: var(--muted); margin-top: 7px; line-height: 1.6; }
+      .photo-grid img.pos-upper { object-position: center 26%; }
+      @media (max-width: 640px) { .ted-photo img { height: 220px; } }
+      .ted .frame { position: relative; padding-top: 56.25%; border-radius: 10px; overflow: hidden; background: #000; }
+      .ted iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+      .ted h3 { font-family: "Noto Serif TC", serif; font-size: 1.3rem; margin: 0 0 8px; }
+      .ted p { color: var(--ink-soft); margin: 0 0 12px; font-size: .95rem; }
+      .awards { list-style: none; margin: 18px 0 0; padding: 0; }
+      .awards li { display: flex; gap: 14px; padding: 10px 0; border-top: 1px solid var(--line); align-items: baseline; }
+      .awards .ay { font-family: "Noto Serif TC", serif; font-weight: 900; color: var(--gold); white-space: nowrap; }
+      .awards .an { font-weight: 700; }
+      .awards .ao { color: var(--muted); font-size: .88rem; display: block; font-weight: 400; }
+
+      /* ---------- speaking ---------- */
+      .hero-position { font-weight: 700; color: var(--brick); margin: -8px 0 14px; font-size: 1.02rem; }
+      .topic-meta { display: block; margin-top: 12px; padding-top: 10px; border-top: 1px dashed var(--line); font-size: .86rem; color: var(--ink-soft); line-height: 1.65; }
+      .topic-meta b { color: var(--ink); }
+      .invite-list { margin: 10px 0 0; padding-left: 1.2em; color: var(--ink-soft); font-size: .93rem; }
+      .invite-list li { margin-bottom: 5px; }
+      .speak-cta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+      .geo-def { color: var(--ink-soft); font-size: .98rem; line-height: 1.75; margin: 0 0 14px; max-width: 34em; }
+      .geo-def-sec { color: var(--ink); font-weight: 500; margin: 6px 0 10px 50px; max-width: 46em; }
+      @media (max-width: 640px) { .geo-def-sec { margin-left: 0; } }
+      .faq { padding: 6px 28px; }
+      .faq dl { margin: 0; }
+      .faq-item { padding: 18px 0; border-top: 1px solid var(--line); }
+      .faq-item:first-child { border-top: 0; }
+      .faq dt { font-family: "Noto Serif TC", serif; font-weight: 900; font-size: 1.02rem; margin: 0 0 6px; }
+      .faq dd { margin: 0; color: var(--ink-soft); font-size: .95rem; max-width: 52em; overflow-wrap: anywhere; }
+      @media (max-width: 640px) { .faq { padding: 2px 20px; } .faq-item { padding: 16px 0; } }
+
+      /* ---------- links / next ---------- */
+      .links { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+      .link-card { display: block; border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; text-decoration: none; color: var(--ink); min-height: 4.5rem; background: var(--bg-raise); box-shadow: var(--shadow); }
+      .link-card:hover { border-color: var(--brick); color: var(--ink); }
+      .link-card .lt { font-weight: 700; display: block; }
+      .link-card .lu { font-size: .8rem; color: var(--muted); word-break: break-all; }
+      .link-card .ld { font-size: .86rem; color: var(--ink-soft); display: block; margin-top: 4px; }
+      .next { margin-top: 34px; padding: 24px 26px; display: flex; flex-wrap: wrap; gap: 10px 30px; align-items: baseline; justify-content: space-between; }
+      .next h3 { margin: 0; font-family: "Noto Serif TC", serif; font-size: 1.15rem; }
+      .next p { margin: 4px 0 0; color: var(--ink-soft); font-size: .92rem; max-width: 46em; }
+
+      footer { margin-top: 64px; border-top: 2px solid var(--ink); padding: 22px 0 40px; color: var(--muted); font-size: .85rem; }
+      footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 28px; justify-content: space-between; }
+
+      @media (max-width: 900px) {
+        .hero-grid { grid-template-columns: 1fr; }
+        .stats { grid-template-columns: repeat(2, 1fr); }
+        .stat { border-bottom: 1px solid var(--line); }
+        .about-grid { grid-template-columns: 1fr; }
+        .lib-grid { grid-template-columns: repeat(2, 1fr); }
+        .prog-grid { grid-template-columns: 1fr; }
+        .links { grid-template-columns: repeat(2, 1fr); }
+        .ted { grid-template-columns: 1fr; }
+        .people { grid-template-columns: 1fr; }
+      }
+      /* ---------- language toggle ---------- */
+      .topnav .wrap { align-items: center; }
+      .nav-scroll { display: flex; gap: 2px 4px; flex-wrap: wrap; flex: 1 1 auto; min-width: 0; }
+      .nav-scroll::-webkit-scrollbar { display: none; }
+      /* collapsed nav (narrow screens): current page + menu button + language, one row */
+      .nav-current { display: none; font-weight: 700; font-size: .92rem; color: var(--teal); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+      .nav-toggle { display: none; align-items: center; gap: 6px; margin-left: auto; border: 1px solid var(--line-strong); background: var(--bg-raise); color: var(--ink); font: inherit; font-size: .85rem; font-weight: 700; padding: 4px 12px; border-radius: 999px; cursor: pointer; min-height: 2.25rem; flex: 0 0 auto; }
+      .nav-toggle svg { flex: 0 0 auto; }
+      .topnav.open .nav-toggle { background: var(--teal); border-color: var(--teal); color: #fff; }
+      @media (prefers-color-scheme: dark) { .topnav.open .nav-toggle { color: #0f1512; } }
+      .lang-toggle { margin-left: 10px; display: inline-flex; flex: 0 0 auto; align-self: center; border: 1px solid var(--line-strong); border-radius: 999px; overflow: hidden; background: var(--bg-raise); }
+      @media (max-width: 640px) { .nav-scroll { flex-wrap: wrap; overflow-x: visible; } .lang-toggle { margin-left: auto; } }
+      .lang-toggle button { border: none; background: transparent; color: var(--ink-soft); font: inherit; font-size: .85rem; font-weight: 700; padding: 4px 13px; cursor: pointer; min-height: 2.25rem; }
+      .lang-toggle button[aria-pressed="true"] { background: var(--teal); color: #fff; }
+      @media (prefers-color-scheme: dark) { .lang-toggle button[aria-pressed="true"] { color: #0f1512; } }
+      html[lang="en"] .hn-cover-art .ca-t { letter-spacing: .04em; text-indent: .04em; font-size: 1.35rem; }
+      html[lang="en"] .hn-media.ted-art .ta-t { letter-spacing: .02em; text-indent: .02em; font-size: 1.55rem; }
+      html[lang="en"] .hero h1 { font-size: clamp(2rem, 4.6vw, 3.1rem); }
+      html[lang="en"] .topnav a { font-size: .83rem; }
+
+      @media (max-width: 640px) {
+        .books { grid-template-columns: 1fr; }
+        .lib-grid { grid-template-columns: 1fr; }
+        .guide-grid { grid-template-columns: 1fr; }
+        .travel ol { grid-template-columns: 1fr; }
+        .shelf ol { columns: 1; }
+        .links { grid-template-columns: 1fr; }
+        section { padding-top: 44px; }
+        .eps .ed { display: none; }
+      }
+
+      /* ---------- narrow screens: one-row nav, calmer hero ---------- */
+      @media (max-width: 1080px) {
+        .topnav .wrap { flex-wrap: wrap; overflow-x: visible; row-gap: 0; padding-top: 8px; padding-bottom: 8px; }
+        .nav-current { display: block; flex: 0 1 auto; }
+        .nav-toggle { display: inline-flex; }
+        .lang-toggle { margin-left: 8px; }
+        .nav-scroll { display: none; order: 4; flex-basis: 100%; padding: 10px 0 4px; gap: 6px; }
+        .topnav.open .nav-scroll { display: flex; flex-wrap: wrap; }
+        .topnav.open .nav-scroll a { padding: 8px 14px; font-size: .92rem; border: 1px solid var(--line); background: var(--bg-raise); }
+        .topnav.open .nav-scroll a.active { background: var(--teal); border-color: var(--teal); }
+      }
+      /* English labels are longer, so collapse earlier to keep the bar on one row */
+      @media (max-width: 1340px) {
+        html[lang="en"] .topnav .wrap { flex-wrap: wrap; overflow-x: visible; row-gap: 0; padding-top: 8px; padding-bottom: 8px; }
+        html[lang="en"] .nav-current { display: block; flex: 0 1 auto; }
+        html[lang="en"] .nav-toggle { display: inline-flex; }
+        html[lang="en"] .lang-toggle { margin-left: 8px; }
+        html[lang="en"] .nav-scroll { display: none; order: 4; flex-basis: 100%; padding: 10px 0 4px; gap: 6px; }
+        html[lang="en"] .topnav.open .nav-scroll { display: flex; flex-wrap: wrap; }
+        html[lang="en"] .topnav.open .nav-scroll a { padding: 8px 14px; font-size: .92rem; border: 1px solid var(--line); background: var(--bg-raise); }
+        html[lang="en"] .topnav.open .nav-scroll a.active { background: var(--teal); border-color: var(--teal); }
+      }
+      @media (max-width: 640px) {
+        .hero { padding-top: 26px; }
+        .hero h1 { font-size: clamp(1.85rem, 8.6vw, 2.3rem); line-height: 1.32; }
+        html[lang="en"] .hero h1 { font-size: clamp(1.7rem, 7.6vw, 2.1rem); }
+        .hero .sub { font-size: 1.02rem; }
+        .hero-position { font-size: .92rem; line-height: 1.65; }
+      }
+
+      /* ============================================================
+         Home upgrade: wordmark nav, hero, stats, trust band,
+         five capacities, photo timeline, bookshelf, entries
+         ============================================================ */
+
+      /* ---------- nav: wordmark + ten items on one row ---------- */
+      .topnav { box-shadow: 0 1px 0 var(--line); transition: box-shadow .25s ease; }
+      .topnav.scrolled { box-shadow: 0 10px 28px rgba(18, 38, 29, .16); }
+      .topnav .wrap { max-width: 1300px; padding-left: 16px; padding-right: 16px; flex-wrap: nowrap; overflow-x: visible; }
+      .topnav a { font-size: .82rem; padding: 5px 7px; }
+      html[lang="en"] .topnav a { font-size: .8rem; }
+      .nav-scroll { flex-wrap: nowrap; gap: 2px; }
+      .topnav a.brand { display: inline-flex; flex-direction: column; align-items: flex-start; gap: 1px; padding: 3px 10px 3px 0; margin-right: 4px; border-radius: 8px; color: var(--ink); flex: 0 0 auto; }
+      .topnav a.brand:hover { background: transparent; color: var(--brick); }
+      .topnav a.brand.active, .topnav a.brand.active:hover { background: transparent; color: var(--brick); }
+      .brand-main { font-family: "Noto Serif TC", serif; font-weight: 900; font-size: 1.14rem; line-height: 1.15; letter-spacing: .06em; white-space: nowrap; }
+      .brand-sub { font-size: .56rem; font-weight: 700; letter-spacing: .34em; color: var(--muted); line-height: 1; white-space: nowrap; }
+      .lang-toggle { margin-left: 8px; }
+      .lang-toggle button { padding: 4px 10px; font-size: .8rem; }
+      @media (max-width: 1210px) {
+        .topnav .wrap { flex-wrap: wrap; row-gap: 0; padding-top: 8px; padding-bottom: 8px; }
+        .nav-current { display: block; flex: 0 1 auto; }
+        .nav-toggle { display: inline-flex; }
+        .lang-toggle { margin-left: 8px; }
+        .nav-scroll { display: none; order: 4; flex-basis: 100%; padding: 10px 0 4px; gap: 6px; flex-wrap: wrap; }
+        .topnav.open .nav-scroll { display: flex; flex-wrap: wrap; }
+        .topnav.open .nav-scroll a { padding: 8px 14px; font-size: .92rem; border: 1px solid var(--line); background: var(--bg-raise); }
+        .topnav.open .nav-scroll a.active { background: var(--teal); border-color: var(--teal); }
+      }
+      @media (max-width: 480px) {
+        .brand-main { font-size: 1rem; }
+        .nav-current { font-size: .84rem; }
+        .nav-toggle { padding: 4px 10px; }
+        .lang-toggle button { padding: 4px 8px; }
+      }
+
+      /* ---------- hero: copy + full-height team photo ---------- */
+      .hero { padding-top: 38px; }
+      .hero-grid { grid-template-columns: .94fr 1.06fr; gap: 40px; align-items: stretch; }
+      .hero-copy { align-self: center; padding: 12px 0; }
+      .hero-photo { position: relative; min-height: clamp(470px, 52vw, 560px); border-radius: 18px; overflow: hidden; box-shadow: 0 22px 48px rgba(18, 38, 29, .20); background: var(--teal-soft); }
+      .hero-photo img { position: absolute; inset: 0; width: 100%; height: 100%; min-height: 0; max-height: none; object-fit: cover; object-position: center 42%; border-radius: 0; box-shadow: none; }
+      .hero-photo figcaption { position: absolute; left: 0; right: 0; bottom: 0; margin: 0; padding: 44px 20px 15px; color: #fff; font-size: .84rem; font-weight: 700; line-height: 1.55; background: linear-gradient(180deg, rgba(10, 22, 17, 0), rgba(10, 22, 17, .72)); }
+      .hero-strip { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 16px; }
+      .hero-strip-card { position: relative; display: block; height: 196px; border-radius: 14px; overflow: hidden; text-decoration: none; box-shadow: var(--shadow); background: var(--teal-soft); }
+      .hero-strip-card img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .45s ease; }
+      .hero-strip-card:hover img { transform: scale(1.04); }
+      @media (prefers-reduced-motion: reduce) { .hero-strip-card img { transition: none; } .hero-strip-card:hover img { transform: none; } }
+      .hs-tag { position: absolute; top: 12px; left: 12px; background: rgba(13, 42, 32, .78); color: #fff; font-size: .76rem; font-weight: 700; letter-spacing: .14em; padding: 3px 11px; border-radius: 999px; }
+      .hs-cap { position: absolute; left: 0; right: 0; bottom: 0; padding: 36px 14px 11px; color: #fff; font-size: .83rem; font-weight: 700; line-height: 1.5; background: linear-gradient(180deg, rgba(10, 22, 17, 0), rgba(10, 22, 17, .74)); }
+      @media (max-width: 900px) {
+        .hero-grid { grid-template-columns: 1fr; gap: 22px; }
+        .hero-photo { min-height: 340px; }
+      }
+      @media (max-width: 640px) {
+        .hero { padding-top: 20px; }
+        .hero-copy { padding: 0; }
+        .hero h1 { font-size: clamp(1.8rem, 8.4vw, 2.15rem); line-height: 1.3; }
+        .hero .sub { margin-bottom: 8px; }
+        .geo-def { margin-bottom: 8px; font-size: .93rem; }
+        .hero-motto { margin-bottom: 16px; font-size: 1.02rem; }
+        .hero-photo { min-height: 296px; border-radius: 14px; }
+        .hero-strip { gap: 8px; margin-top: 10px; }
+        .hero-strip-card { height: 118px; border-radius: 10px; }
+        .hs-tag { top: 8px; left: 8px; font-size: .66rem; padding: 2px 8px; letter-spacing: .08em; }
+        .hs-cap { padding: 26px 9px 8px; font-size: .7rem; line-height: 1.45; }
+      }
+
+      /* ---------- stats: icons, bigger numbers, whole card links ---------- */
+      .home-stats { margin-top: 38px; }
+      a.hstat { display: block; text-decoration: none; color: var(--ink); position: relative; transition: transform .22s ease, border-color .22s ease; }
+      a.hstat:hover { transform: translateY(-3px); border-color: var(--brick); color: var(--ink); }
+      @media (prefers-reduced-motion: reduce) { a.hstat { transition: none; } a.hstat:hover { transform: none; } }
+      .hstat .hs-ico { display: inline-flex; align-items: center; justify-content: center; width: 42px; height: 42px; border-radius: 50%; background: var(--brick-soft); color: var(--brick); margin-bottom: 12px; }
+      .hstat:nth-child(2) .hs-ico { background: var(--teal-soft); color: var(--teal); }
+      .hstat:nth-child(3) .hs-ico { background: var(--gold-soft); color: var(--gold); }
+      .hstat:nth-child(4) .hs-ico { background: var(--teal-soft); color: var(--teal); }
+      .hstat .hs-ico svg { width: 22px; height: 22px; }
+      .hstat .num { font-size: clamp(2.6rem, 5vw, 3.6rem); }
+      .hstat .hs-go { position: absolute; top: 18px; right: 18px; color: var(--muted); font-weight: 700; }
+      a.hstat:hover .hs-go { color: var(--brick); }
+
+      /* ---------- trust band ---------- */
+      .trust-band { margin-top: 16px; background: var(--bg-raise); border: 1px solid var(--line); border-radius: 18px; box-shadow: var(--shadow); padding: 28px 30px 26px; display: grid; grid-template-columns: 1.12fr .88fr; gap: 34px; }
+      .trust-band h2 { font-size: 1.08rem; letter-spacing: .04em; margin: 0 0 16px; display: flex; align-items: center; gap: 10px; }
+      .trust-band h2::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+      .trust-marks { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px 20px; }
+      .trust-mark { display: block; text-decoration: none; color: var(--ink-soft); line-height: 1.35; }
+      .trust-mark .tm-name { display: block; font-family: "Noto Serif TC", serif; font-weight: 900; font-size: 1.16rem; color: var(--ink); }
+      .trust-mark .tm-note { display: block; font-size: .78rem; color: var(--muted); margin-top: 3px; line-height: 1.5; }
+      .trust-mark:hover .tm-name { color: var(--brick); }
+      .trust-mark.tedmark .tm-name { font-family: "Noto Sans TC", sans-serif; font-weight: 900; letter-spacing: .02em; font-size: 1.28rem; }
+      .trust-mark.tedmark .tm-name b { color: var(--brick); font-weight: 900; }
+      .school-tags { display: flex; flex-wrap: wrap; gap: 9px; }
+      .school-tag { display: inline-flex; align-items: baseline; gap: 7px; text-decoration: none; border: 1px solid var(--line-strong); border-radius: 999px; padding: 6px 14px; color: var(--ink); background: var(--bg); min-height: 2.4rem; }
+      .school-tag b { font-weight: 700; font-size: .92rem; white-space: nowrap; }
+      .school-tag span { font-size: .76rem; color: var(--muted); white-space: nowrap; }
+      .school-tag:hover { border-color: var(--teal); background: var(--teal-soft); color: var(--ink); }
+      .school-tag.more { border-style: dashed; color: var(--teal); font-weight: 700; font-size: .9rem; align-items: center; }
+      @media (max-width: 900px) {
+        .trust-band { grid-template-columns: 1fr; gap: 26px; padding: 24px 22px; }
+        .trust-marks { grid-template-columns: repeat(3, 1fr); }
+      }
+      @media (max-width: 560px) {
+        .trust-marks { grid-template-columns: repeat(2, 1fr); gap: 16px 14px; }
+        .trust-mark .tm-name { font-size: 1.04rem; }
+        .school-tag { padding: 5px 12px; }
+        .school-tag span { display: none; }
+        .school-tag.more span { display: inline; }
+      }
+
+      /* ---------- five capacities: same page background, colour-coded white cards ---------- */
+      html, body { overflow-x: clip; }
+      .five-powers { margin-top: 58px; background: transparent; color: var(--ink); }
+      .five-powers h2 { color: var(--ink); font-size: clamp(1.7rem, 4vw, 2.3rem); }
+      .five-powers h2 .turn { color: var(--brick); }
+      .fp-cards { margin-top: 24px; gap: 14px; }
+      .fp-card { background: linear-gradient(180deg, var(--brick-soft) 0, var(--bg-raise) 108px); border: 1px solid var(--line); border-top: 3px solid var(--brick); border-radius: 16px; box-shadow: var(--shadow); padding: 20px 18px 18px; color: var(--ink); }
+      .fp-card:nth-child(2), .fp-card:nth-child(5) { background: linear-gradient(180deg, var(--teal-soft) 0, var(--bg-raise) 108px); border-top-color: var(--teal); }
+      .fp-card:nth-child(3) { background: linear-gradient(180deg, var(--gold-soft) 0, var(--bg-raise) 108px); border-top-color: var(--gold); }
+      .fp-card .fp-ico { display: inline-flex; align-items: center; justify-content: center; width: 46px; height: 46px; border-radius: 50%; background: var(--bg-raise); color: var(--brick); box-shadow: inset 0 0 0 1px var(--line); margin-bottom: 14px; }
+      .fp-card:nth-child(2) .fp-ico, .fp-card:nth-child(5) .fp-ico { color: var(--teal); }
+      .fp-card:nth-child(3) .fp-ico { color: var(--gold); }
+      .fp-card .fp-ico svg { width: 24px; height: 24px; }
+      .fp-card .fp-no { color: var(--brick); }
+      .fp-card:nth-child(2) .fp-no, .fp-card:nth-child(5) .fp-no { color: var(--teal); }
+      .fp-card:nth-child(3) .fp-no { color: var(--gold); }
+      .fp-card .fp-name { color: var(--ink); }
+      .fp-card .fp-en { color: var(--muted); }
+      .fp-card .fp-big { font-family: "Noto Serif TC", serif; font-weight: 900; font-size: clamp(1.9rem, 3.4vw, 2.5rem); line-height: 1.1; color: var(--ink); margin-top: 18px; }
+      .fp-card .fp-big small { font-size: .48em; font-weight: 700; color: var(--brick); margin-left: 3px; }
+      .fp-card:nth-child(2) .fp-big small, .fp-card:nth-child(5) .fp-big small { color: var(--teal); }
+      .fp-card:nth-child(3) .fp-big small { color: var(--gold); }
+      .fp-card .fp-proof { margin: 0; padding-top: 7px; color: var(--ink-soft); font-weight: 400; font-size: .86rem; }
+      @media (max-width: 560px) { .five-powers { margin-top: 46px; } }
+
+      /* ---------- timeline: photo at every node, bolder track ---------- */
+      .tl-home { margin-top: 58px; }
+      .tl-track { gap: 18px; }
+      .tl-track::before { top: 163px; left: 9%; right: 9%; height: 4px; border-radius: 4px; background: linear-gradient(90deg, var(--brick), var(--teal) 55%, var(--brick)); opacity: .55; }
+      .tl-item { padding: 0; }
+      .tl-photo { display: block; height: 140px; border-radius: 12px; overflow: hidden; box-shadow: var(--shadow); background: var(--teal-soft); }
+      .tl-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+      .tl-dot { width: 18px; height: 18px; border-width: 4px; margin-top: 14px; }
+      .tl-year { font-size: 1.5rem; margin-top: 10px; }
+      @media (max-width: 900px) {
+        .tl-photo { height: 104px; }
+        .tl-track::before { top: 127px; }
+        .tl-year { font-size: 1.25rem; }
+        .tl-label { font-size: .82rem; }
+      }
+      @media (max-width: 640px) {
+        .tl-track { display: block; }
+        .tl-track::before { top: 10px; bottom: 10px; left: 8px; right: auto; width: 4px; height: auto; background: linear-gradient(180deg, var(--brick), var(--teal) 55%, var(--brick)); }
+        .tl-item { display: grid; grid-template-columns: 104px 1fr; gap: 6px 16px; text-align: left; padding: 12px 0 12px 34px; align-items: start; }
+        .tl-photo { height: 78px; grid-row: span 2; }
+        .tl-dot { position: absolute; left: 0; top: 16px; margin: 0; transform: none; }
+        .tl-year { margin-top: 2px; min-width: 0; }
+        .tl-label { margin-top: 0; }
+      }
+
+      /* ---------- bookshelf: real shelves, featured new book ---------- */
+      .home-books { margin-top: 58px; }
+      .home-books h2 { font-size: clamp(1.45rem, 3.4vw, 1.9rem); }
+      .hb-desc { color: var(--ink-soft); margin: 6px 0 0; font-size: .95rem; }
+      .shelf-wrap { display: grid; grid-template-columns: 292px 1fr; gap: 26px; margin-top: 24px; align-items: stretch; }
+      .hb-feature { display: flex; flex-direction: column; text-decoration: none; color: var(--ink); background: linear-gradient(180deg, var(--gold-soft) 0, var(--bg-raise) 240px); border: 1px solid var(--line); border-radius: 18px; padding: 24px 24px 20px; box-shadow: var(--shadow); }
+      .hb-feature:hover { color: var(--ink); border-color: var(--brick); }
+      .hb-feature .hf-tag { align-self: flex-start; background: var(--brick); color: #fff; font-size: .76rem; font-weight: 700; letter-spacing: .12em; padding: 3px 12px; border-radius: 999px; margin-bottom: 16px; }
+      @media (prefers-color-scheme: dark) { .hb-feature .hf-tag { color: #0f1512; } }
+      .hb-feature .hf-cover { background: #fff; border-radius: 10px; padding: 14px; box-shadow: 0 14px 30px rgba(60, 38, 18, .20); }
+      .hb-feature .hf-cover img { width: 100%; height: 274px; object-fit: contain; display: block; }
+      .hb-feature .hf-body { flex: 1; }
+      .hb-feature .hf-body { display: flex; flex-direction: column; align-items: flex-start; }
+      .hb-feature .hf-t { font-family: "Noto Serif TC", serif; font-weight: 900; font-size: 1.42rem; line-height: 1.35; margin-top: 18px; }
+      .hb-feature .hf-y { color: var(--ink-soft); font-size: .88rem; margin-top: 4px; }
+      .hb-feature .hf-go { margin-top: auto; padding-top: 16px; font-weight: 700; font-size: .9rem; color: var(--teal); }
+      .shelf-rows { display: flex; flex-direction: column; gap: 30px; justify-content: space-between; }
+      .shelf-row-label { display: flex; align-items: center; gap: 10px; font-family: "Noto Serif TC", serif; font-weight: 900; font-size: 1.02rem; margin-bottom: 12px; }
+      .shelf-row-label::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+      .shelf-row-label .srl-count { font-family: "Noto Sans TC", sans-serif; font-size: .78rem; font-weight: 700; color: var(--teal); background: var(--teal-soft); border-radius: 999px; padding: 2px 11px; }
+      .shelf-row-label.team .srl-count { color: var(--brick); background: var(--brick-soft); }
+      .hb-grid { margin-top: 0; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+      .hb-card { background: transparent; border: none; border-radius: 0; padding: 0; box-shadow: none; display: flex; flex-direction: column; }
+      .hb-card:hover { border-color: transparent; }
+      .hb-cover { position: relative; height: 196px; display: flex; align-items: flex-end; justify-content: center; border-bottom: 11px solid #7c4f2a; background: linear-gradient(180deg, transparent calc(100% - 11px), #96683c calc(100% - 11px), #6e4525 100%); box-shadow: 0 14px 16px -12px rgba(60, 38, 18, .45); padding: 0 8px; }
+      .hb-cover::before { content: ""; position: absolute; left: 0; right: 0; bottom: 11px; height: 14px; background: linear-gradient(180deg, transparent, rgba(60, 38, 18, .18)); pointer-events: none; }
+      .hb-card .hb-cover img { width: auto; max-width: 100%; height: calc(100% - 11px); aspect-ratio: auto; object-fit: contain; object-position: bottom center; border-radius: 3px 6px 0 0; box-shadow: -5px 0 10px -4px rgba(30, 20, 10, .35), 7px 0 14px -6px rgba(30, 20, 10, .30); background: #fff; }
+      .hb-card:hover .hb-cover img { transform: translateY(-4px); }
+      .hb-card .hb-cover img { transition: transform .25s ease; }
+      @media (prefers-reduced-motion: reduce) { .hb-card .hb-cover img { transition: none; } .hb-card:hover .hb-cover img { transform: none; } }
+      .hb-card .hb-t { text-align: center; margin-top: 12px; }
+      .hb-card.is-oop { cursor: default; }
+      .hb-card.is-oop:hover .hb-cover img { transform: none; }
+      .book .cover a { display: block; }
+      .pbook .buy, .book .buy.oop { margin-top: 10px; font-size: .86rem; font-weight: 700; color: var(--muted); }
+      .hb-card .hb-y { text-align: center; }
+      @media (max-width: 900px) {
+        .shelf-wrap { grid-template-columns: 1fr; }
+        .hb-feature { flex-direction: row; gap: 20px; align-items: center; }
+        .hb-feature .hf-cover { flex: 0 0 168px; }
+        .hb-feature .hf-cover img { height: 168px; }
+        .hb-feature .hf-body { display: flex; flex-direction: column; align-items: flex-start; }
+        .hb-feature .hf-go { margin-top: 10px; padding-top: 0; }
+      }
+      @media (max-width: 640px) {
+        .hb-grid { grid-template-columns: repeat(3, 1fr); gap: 10px; }
+        .hb-cover { height: 138px; padding: 0 4px; }
+        .hb-card .hb-t { font-size: .8rem; margin-top: 9px; }
+        .hb-card .hb-y { font-size: .72rem; }
+        .hb-feature { padding: 18px; gap: 16px; }
+        .hb-feature .hf-cover { flex-basis: 118px; padding: 9px; }
+        .hb-feature .hf-cover img { height: 118px; }
+        .hb-feature .hf-t { font-size: 1.12rem; margin-top: 0; }
+        .hb-feature .hf-tag { margin-bottom: 10px; }
+      }
+
+      /* ---------- entries: two large, the rest small, dark closing banner ---------- */
+      .home-nav { margin-top: 58px; }
+      .hn-primary { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 18px; }
+      .hn-primary .hn-media { aspect-ratio: 16 / 8.6; }
+      .hn-primary .hn-t { font-size: 1.38rem; }
+      .hn-primary .hn-d { font-size: .96rem; }
+      .hn-primary .hn-body { padding: 18px 22px 20px; }
+      .hn-secondary { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 14px; }
+      .hn-secondary .hn-media { aspect-ratio: 16 / 9.4; }
+      .hn-secondary .hn-body { padding: 13px 16px 15px; }
+      .hn-secondary .hn-t { font-size: 1rem; }
+      .hn-secondary .hn-d { font-size: .84rem; }
+      .hn-secondary .hn-card.wide { grid-column: span 2; }
+      .hn-secondary .hn-card.wide .hn-media { aspect-ratio: 16 / 4.55; }
+      .contact-banner { margin-top: 18px; border-radius: 18px; padding: 30px 32px; color: #fff; background: radial-gradient(120% 170% at 8% 0%, #1a4a38 0%, #12362a 55%, #0c281e 100%); box-shadow: 0 18px 40px rgba(18, 38, 29, .22); display: flex; flex-wrap: wrap; gap: 20px 36px; align-items: center; justify-content: space-between; }
+      .contact-banner h3 { font-family: "Noto Serif TC", serif; font-weight: 900; font-size: 1.55rem; margin: 0 0 6px; color: #fff; }
+      .contact-banner p { margin: 0; color: rgba(255, 255, 255, .78); font-size: .94rem; max-width: 30em; }
+      .contact-banner .cb-links { display: flex; flex-wrap: wrap; gap: 10px; }
+      .cb-btn { display: inline-flex; align-items: center; min-height: 2.75rem; padding: 8px 18px; border-radius: 10px; font-weight: 700; font-size: .92rem; text-decoration: none; border: 1px solid rgba(255, 255, 255, .45); color: #fff; }
+      .cb-btn:hover { background: rgba(255, 255, 255, .12); color: #fff; }
+      .cb-btn.solid { background: #b23a26; border-color: #b23a26; }
+      .cb-btn.solid:hover { background: #c4452d; }
+      .contact-banner .cb-more { display: inline-block; margin-top: 12px; color: #e8b45a; font-weight: 700; font-size: .88rem; text-decoration: none; }
+      .contact-banner .cb-more:hover { color: #f2cd8a; }
+      @media (max-width: 900px) {
+        .hn-secondary { grid-template-columns: repeat(2, 1fr); }
+        .hn-secondary .hn-card.wide .hn-media { aspect-ratio: 16 / 4.7; }
+      }
+      @media (max-width: 640px) {
+        .hn-primary { grid-template-columns: 1fr; }
+        .hn-primary .hn-media { aspect-ratio: 16 / 9; }
+        .contact-banner { padding: 24px 20px; }
+        .contact-banner .cb-links { width: 100%; }
+        .cb-btn { flex: 1 1 auto; justify-content: center; }
+      }
+    </style>
+</head>
+<body>
+<nav aria-label="本站導覽" class="topnav" data-en-aria="Site navigation">
+<div class="wrap">
+<a aria-label="轉個彎旅行・回首頁" class="brand nav-link" data-en-aria="Travel Rick · back to home" data-view="home" href="https://travelrick.github.io/" data-root-view="home"><span class="brand-main" data-en="Travel Rick">轉個彎旅行</span><span class="brand-sub" data-en="轉個彎旅行">TRAVEL RICK</span></a>
+<span aria-hidden="true" class="nav-current" id="nav-current"></span>
+<div class="nav-scroll" id="nav-scroll">
+<a class="nav-link" data-en="Speaking · TED" data-view="ted" href="https://travelrick.github.io/speaking/" data-page="speaking">演講邀約・TED</a>
+<a class="nav-link" data-en="About" data-view="about" href="https://travelrick.github.io/about/" data-page="about">關於 Rick</a>
+<a class="nav-link" data-en="Rural Taiwan" data-view="gongyi" href="https://travelrick.github.io/public-benefit/" data-page="public-benefit">走進偏鄉・公益學習網</a>
+<a class="nav-link" data-en="CoWrite30" data-view="lexie" href="https://travelrick.github.io/cowrite/" data-page="cowrite">樂寫・圓夢寫手</a>
+<a class="nav-link" data-en="Commercial Publishing" data-view="books" href="https://travelrick.github.io/books/" data-page="books">商業出版・我的書架</a>
+<a class="nav-link" data-en="Library" data-view="library" href="https://travelrick.github.io/articles/" data-page="articles">文章總庫</a>
+<a class="nav-link" data-en="Wind30 Tours" data-view="wind30" href="https://travelrick.github.io/wind30/" data-page="wind30">瘋城走讀</a>
+<a class="nav-link" data-en="Travel" data-view="travel" href="https://travelrick.github.io/travel/" data-page="travel">旅行紀事</a>
+<a class="nav-link" data-en="CoWrite30 Podcast" data-view="podcast" href="https://travelrick.github.io/podcast/" data-page="podcast">樂寫之聲 Podcast</a>
+<a class="nav-link" data-en="Find Me" data-view="links" href="https://travelrick.github.io/contact/" data-page="contact">找到我</a>
+        </div>
+<button aria-controls="nav-scroll" aria-expanded="false" aria-label="導覽選單" class="nav-toggle" data-en-aria="Navigation menu" id="nav-toggle" type="button"><svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-width="2.2" viewBox="0 0 24 24" width="16"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span data-en="Menu">選單</span></button>
+<div class="lang-toggle" role="group" aria-label="Language / 語言"><button type="button" data-lang="zh" aria-pressed="true">中文</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div>
+</div>
+</nav>
+<main class="wrap">
+<!-- ============ HERO / HOME ============ -->
+<section aria-labelledby="h-podcast" class="view-panel active" data-view="podcast" id="podcast">
+<div class="sec-head"><span class="sec-no">玖</span><h2 data-en="Voices of CoWrite30 Podcast" id="h-podcast">樂寫之聲 Podcast</h2></div>
+<p class="sec-desc" data-en="Voices of CoWrite30 （樂寫之聲）, CoWrite30’s podcast, hosted on Firstory. “In a hurried society, take a breath and listen to travellers’ footsteps across the land, and let your heart travel with the sound.” Travel notes, book readings and arts-and-culture stories. Episode titles stay in Chinese, as published.">樂寫之聲 Podcast，樂寫的節目，Firstory 託管。「在慌忙的社會，喘口氣，聆聽旅人踏過四方的跫履，讓心靈跟著聲音去旅行。」內容是旅遊見聞、書籍導讀與藝文資訊。</p>
+<div class="card pod-head">
+<div>
+<div class="pt" data-en="Voices of CoWrite30">樂寫之聲</div>
+<p data-en="On air since 2021. 22 episodes collected: 11 with verifiable air dates, 11 with titles only; numbering reaches at least EP31, with the rest still being gathered. Click an episode title to listen on KKBOX (episodes without a direct link go to the show page).">2021 年開播。已收 22 集：11 集有播出日期可驗證，11 集僅取得標題；節目編號至少到 EP31，其餘集數補收中。點集名可直接在 KKBOX 收聽（未取得單集連結者連到節目頁）。</p>
+</div>
+<a class="btn" data-en="Open the show on KKBOX" href="https://podcast.kkbox.com/sg/channel/8o7qJBrlYbbwlzHINp" rel="noopener" target="_blank">在 KKBOX 打開節目</a>
+</div>
+<div class="card" style="padding:10px 26px 16px">
+<ol class="eps">
+<li><span class="ep">EP02</span><span class="et"><a href="https://podcast.kkbox.com/tw/episode/1XDRjK6CjGhd4Hdqlt" rel="noopener" target="_blank">下一站，博物館！</a><span class="eg" data-en="Guest: storyteller Mu En · 11 min">來賓：說書人：沐恩・11 分鐘</span></span><span class="ed">2021-03-06</span></li>
+<li><span class="ep">EP11</span><span class="et"><a href="https://podcast.kkbox.com/tw/episode/Kp1EB9Vl5LqMXZ6Pzf" rel="noopener" target="_blank">不只是科技，矽谷的創投、人文與學術文化－樂寫專欄作家 Elaine 的矽谷學習之旅</a><span class="eg" data-en="Guest: Elaine · 24 min">來賓：Elaine・24 分鐘</span></span><span class="ed">2021-08-07</span></li>
+<li><span class="ep">EP21</span><span class="et"><a href="https://podcast.kkbox.com/tw/episode/_aoiJhbXD5oGpZQ9SR" rel="noopener" target="_blank">看不懂展覽，是你的錯嗎？讓我們一窺策展的神祕面貌</a><span class="eg" data-en="Guest: James Guo (Guo Rui-kun), museology specialist · 27 min">來賓：詹姆士 郭（郭瑞坤），博物館學專家・27 分鐘</span></span><span class="ed">2024-01-04</span></li>
+<li><span class="ep">EP24</span><span class="et"><a href="https://podcast.kkbox.com/sg/episode/WoBSFcl8TmT4qy3vro" rel="noopener" target="_blank">新竹青年國樂團專訪：《弦．炫》2024 弦樂組專場音樂會</a><span class="eg" data-en="Guest: Hsinchu Youth Chinese Orchestra (Ou Yang-xuan, Shi Meng-wen, Wu Yi-ru) · 21 min">來賓：新竹青年國樂團（歐陽萱、施孟妏、吳易儒）・21 分鐘</span></span><span class="ed">2024-05-24</span></li>
+<li><span class="ep">EP25</span><span class="et"><a href="https://podcast.kkbox.com/tw/episode/Wl9Iv4FzRGOY3d1Ta-" rel="noopener" target="_blank">莊義得老師分享：運用恆毅力，找到人生振作的力量</a><span class="eg" data-en="Guest: Zhuang Yi-de (Teacher A-De) · 18 min">來賓：莊義得（阿得老師）・18 分鐘</span></span><span class="ed">2024-06-08</span></li>
+<li><span class="ep">EP28</span><span class="et"><a href="https://podcast.kkbox.com/jp/episode/8kqOY4KePrdug5nke2" rel="noopener" target="_blank">陳俊太教授專訪《阿太老師脫口秀專場：笑到噴藥水》</a><span class="eg" data-en="Guests: Prof. Chen Jun-tai, Chen Yu-wei · 31 min">來賓：陳俊太教授、陳昱維・31 分鐘</span></span><span class="ed">2024-10-31</span></li>
+<li><span class="ep">EP29</span><span class="et"><a href="https://podcast.kkbox.com/sg/channel/8o7qJBrlYbbwlzHINp" rel="noopener" target="_blank">旅行餐桌系列一｜好食不如食好：呷米及湧升海洋永續對談</a><span class="eg" data-en="Guests: Jennifer, founder of Cha Mi; Xu Cheng-yu, founder of Yongseng Ocean · 35 min">來賓：呷米主理人 Jennifer、湧升海洋創辦人徐承堉・35 分鐘</span></span><span class="ed">2024-12-18</span></li>
+<li><span class="ep">EP30</span><span class="et"><a href="https://podcast.kkbox.com/sg/channel/8o7qJBrlYbbwlzHINp" rel="noopener" target="_blank">旅行餐桌系列二｜菜單上價格背後的故事</a><span class="eg" data-en="Guests: Jennifer, founder of Cha Mi; Xu Cheng-yu, founder of Yongseng Ocean · 36 min">來賓：呷米主理人 Jennifer、湧升海洋創辦人徐承堉・36 分鐘</span></span><span class="ed">2025-01-01</span></li>
+<li><span class="ep">EP31</span><span class="et"><a href="https://podcast.kkbox.com/sg/episode/1ZKs4j-gWrgypd1WgU" rel="noopener" target="_blank">美國隨想與西班牙之夜：藝文探索的啟航</a><span class="eg" data-en="Guest: Peng Shao-hong · 28 min">來賓：彭少宏・28 分鐘</span></span><span class="ed">2025-01-12</span></li>
+<li><span class="ep" data-en="Episode">單集</span><span class="et"><a href="https://podcast.kkbox.com/sg/channel/8o7qJBrlYbbwlzHINp" rel="noopener" target="_blank">超越盛唐的壁畫時空——「盛世壁藏」觀展與推薦</a><span class="eg" data-en="Guest: Chen Li-kai · 17 min">來賓：陳立楷・17 分鐘</span></span><span class="ed">2025-05-06</span></li>
+<li><span class="ep" data-en="Episode">單集</span><span class="et"><a href="https://podcast.kkbox.com/sg/channel/8o7qJBrlYbbwlzHINp" rel="noopener" target="_blank">蓉丹利專訪《留笑查看︱娛人時代校園喜劇專場》</a><span class="eg" data-en="Guests: Rong Dan Li (Dan Li, Xiao Rong Bao) · 36 min">來賓：蓉丹利（丹利、小蓉包）・36 分鐘</span></span><span class="ed">2025-09-25</span></li>
+<li><span class="ep" data-en="Episode">單集</span><span class="et"><a href="https://podcast.kkbox.com/sg/channel/8o7qJBrlYbbwlzHINp" rel="noopener" target="_blank">《樂遊台灣，綠色慢旅》導讀</a><span class="eg" data-en="Host: Xiao Liu; interviewee: Nai Hua">主持人：小六；受訪者：乃華</span></span><span class="ed"></span></li>
+<li><span class="ep" data-en="Episode">單集</span><span class="et"><a href="https://podcast.kkbox.com/sg/channel/8o7qJBrlYbbwlzHINp" rel="noopener" target="_blank">謝子涵《抓住風一樣的人：政藝少女的日本地方創生官僚見習》導讀</a><span class="eg" data-en="Xu Chen-hao">許宸豪</span></span><span class="ed"></span></li>
+<li><span class="ep" data-en="Episode">單集</span><span class="et"><a href="https://podcast.kkbox.com/sg/channel/8o7qJBrlYbbwlzHINp" rel="noopener" target="_blank">踢踏舞：足夢爵響－踢踏 A 夢</a><span class="eg" data-en="Yang Zong-ru; performed 2024/05/15 at NYCU Performing Arts Hall">楊宗儒；2024/05/15 陽明交大演藝廳演出</span></span><span class="ed"></span></li>
+<li><span class="ep" data-en="Episode">單集</span><span class="et"><a href="https://podcast.kkbox.com/sg/channel/8o7qJBrlYbbwlzHINp" rel="noopener" target="_blank">任蕙蘭《大吼大叫的企鵝媽媽》繪本分享</a></span><span class="ed"></span></li>
+<li><span class="ep" data-en="Episode">單集</span><span class="et"><a href="https://podcast.kkbox.com/sg/channel/8o7qJBrlYbbwlzHINp" rel="noopener" target="_blank">麵茶貓：古典名曲 x 自由爵士 x 拉丁幻想</a></span><span class="ed"></span></li>
+<li><span class="ep" data-en="Episode">單集</span><span class="et"><a href="https://podcast.kkbox.com/sg/channel/8o7qJBrlYbbwlzHINp" rel="noopener" target="_blank">Ivy：新竹青年國樂團琵琶專場</a></span><span class="ed"></span></li>
+<li><span class="ep" data-en="Episode">單集</span><span class="et"><a href="https://podcast.kkbox.com/sg/channel/8o7qJBrlYbbwlzHINp" rel="noopener" target="_blank">《娑婆撒哈拉》說書</a><span class="eg" data-en="Storyteller: Lin Xi-en; host: Zhou Ai-lun">說書人：林希恩；主持人：周愛倫</span></span><span class="ed"></span></li>
+<li><span class="ep" data-en="Episode">單集</span><span class="et"><a href="https://podcast.kkbox.com/sg/channel/8o7qJBrlYbbwlzHINp" rel="noopener" target="_blank">Michelle 芫瑜：山和文字相遇</a></span><span class="ed"></span></li>
+<li><span class="ep" data-en="Episode">單集</span><span class="et"><a href="https://podcast.kkbox.com/sg/channel/8o7qJBrlYbbwlzHINp" rel="noopener" target="_blank">游以寧：會考作文考什麼？</a></span><span class="ed"></span></li>
+<li><span class="ep" data-en="Episode">單集</span><span class="et"><a href="https://podcast.kkbox.com/sg/channel/8o7qJBrlYbbwlzHINp" rel="noopener" target="_blank">林淑萍：陪伴守則八技巧</a></span><span class="ed"></span></li>
+<li><span class="ep" data-en="Episode">單集</span><span class="et"><a href="https://podcast.kkbox.com/sg/channel/8o7qJBrlYbbwlzHINp" rel="noopener" target="_blank">復興廣播電台《樂遊台灣・百年風華》專訪剪輯</a></span><span class="ed"></span></li>
+</ol>
+</div>
+</section>
+<!-- ============ LINKS ============ -->
+<footer>
+<div class="wrap" style="padding:0">
+<span data-en="Travel Rick （轉個彎旅行） — first version completed December 2026. Works data inventoried 2026-12-11; all counts are actual collected numbers.">轉個彎旅行——2026 年 12 月完成第一版。作品資料為 2026-12-11 盤點，篇數皆為實際收錄的數字。</span>
+<span data-en='Facebook: &lt;a href="https://www.facebook.com/travelrick" target="_blank" rel="noopener"&gt;facebook.com/travelrick&lt;/a&gt; · LINE Official Account: &lt;a href="https://line.me/R/ti/p/@765ekqvw" target="_blank" rel="noopener"&gt;@765ekqvw&lt;/a&gt; · Partnership email: &lt;a href="mailto:rick.wind30@gmail.com"&gt;rick.wind30@gmail.com&lt;/a&gt;'>粉絲團：<a href="https://www.facebook.com/travelrick" rel="noopener" target="_blank">facebook.com/travelrick</a> ・ LINE 官方帳號：<a href="https://line.me/R/ti/p/@765ekqvw" rel="noopener" target="_blank">@765ekqvw</a> ・ 合作信箱：<a href="mailto:rick.wind30@gmail.com">rick.wind30@gmail.com</a></span>
+<span><a data-en="Speaking invitations" href="https://travelrick.github.io/speaking/" data-page="speaking">演講邀約專頁</a></span>
+<span><a data-en="About Rick" href="https://travelrick.github.io/about/" data-page="about">關於 Rick</a></span>
+<span><a data-en="Public-Benefit Learning Network" href="https://travelrick.github.io/public-benefit/" data-page="public-benefit">公益學習網專頁</a></span>
+<span><a data-en="CoWrite30" href="https://travelrick.github.io/cowrite/" data-page="cowrite">樂寫專頁</a></span>
+<span><a data-en="Bookshelf" href="https://travelrick.github.io/books/" data-page="books">我的書架專頁</a></span>
+<span><a data-en="Article library" href="https://travelrick.github.io/articles/" data-page="articles">文章總庫專頁</a></span>
+<span><a data-en="Wind30 walking tours" href="https://travelrick.github.io/wind30/" data-page="wind30">瘋城走讀專頁</a></span>
+<span><a data-en="Travel notes" href="https://travelrick.github.io/travel/" data-page="travel">旅行紀事專頁</a></span>
+<span><a data-en="Voices of CoWrite30 Podcast" href="https://travelrick.github.io/podcast/" data-page="podcast">樂寫之聲 Podcast 專頁</a></span>
+<span><a data-en="Find me / contact" href="https://travelrick.github.io/contact/" data-page="contact">找到我・聯絡專頁</a></span>
+</div>
+</footer>
+</main>
+
+
+<script>
+      (function () {
+        var ORDER = ["home","ted","about","gongyi","lexie","books","library","wind30","travel","podcast","links"];
+        var LABEL = { home:"首頁", about:"關於 Rick", travel:"旅行紀事", library:"文章總庫", books:"商業出版・我的書架", lexie:"樂寫・圓夢寫手", gongyi:"走進偏鄉・樂寫公益學習網", podcast:"樂寫之聲 Podcast", wind30:"瘋城走讀", ted:"演講邀約・TED", links:"找到我" };
+        var LABEL_EN = { home:"Home", about:"About Rick", travel:"Travel Notes", library:"Article Library", books:"Commercial Publishing · My Bookshelf", lexie:"CoWrite30 · Dream Writers", gongyi:"Into Rural Taiwan · Learning Network", podcast:"Voices of CoWrite30 Podcast", wind30:"Wind30 Walking Tours", ted:"Speaking · TED", links:"Find Me" };
+        function labels() { return document.documentElement.lang === "en" ? LABEL_EN : LABEL; }
+        var PAGE_URL = {ted:"https://travelrick.github.io/speaking/", about:"https://travelrick.github.io/about/", gongyi:"https://travelrick.github.io/public-benefit/", lexie:"https://travelrick.github.io/cowrite/", books:"https://travelrick.github.io/books/", library:"https://travelrick.github.io/articles/", wind30:"https://travelrick.github.io/wind30/", travel:"https://travelrick.github.io/travel/", podcast:"https://travelrick.github.io/podcast/", links:"https://travelrick.github.io/contact/"};
+        function viewHref(id) { return PAGE_URL[id] ? PAGE_URL[id] + (document.documentElement.lang === "en" ? "?lang=en" : "") : "https://travelrick.github.io/" + (document.documentElement.lang === "en" ? "?lang=en" : "") + (id === "home" ? "" : "#" + id); }
+        function viewPageAttr(id) { return PAGE_URL[id] ? ' data-page="' + PAGE_URL[id].split("/")[3] + '"' : ""; }
+        var TITLES = {
+          zh: { home:"吳孟霖 Rick Wu｜演講邀約・工程師作家・創新教育講者｜轉個彎旅行", about:"關於 Rick｜吳孟霖 工程師・作家・僕人式利他領導｜轉個彎旅行", travel:"旅行紀事｜吳孟霖 Rick Wu 個人旅行照片與體驗｜轉個彎旅行", library:"文章總庫 1,062 篇｜吳孟霖 Rick Wu｜轉個彎旅行", books:"商業出版・我的書架｜吳孟霖與《樂遊台灣》｜轉個彎旅行", lexie:"樂寫・圓夢寫手 CoWrite30｜轉個彎旅行", gongyi:"走進偏鄉・樂寫公益學習網｜偏鄉寫作教育｜轉個彎旅行", podcast:"樂寫之聲 Podcast｜樂寫 CoWrite30・吳孟霖 Rick Wu｜轉個彎旅行", wind30:"瘋城走讀 Wind30｜新竹文化導覽｜轉個彎旅行", ted:"演講邀約・TED｜吳孟霖 Rick Wu 創新教育講者・111 場演講｜轉個彎旅行", links:"找到我｜吳孟霖 Rick Wu LinkedIn・粉絲團・合作信箱｜轉個彎旅行" },
+          en: { home:"Rick Wu (Meng-Lin Wu) | Speaking · Engineer, Writer, Education Innovator | Travel Rick", about:"About Rick Wu | Engineer, Writer, Servant Leadership | Travel Rick", travel:"Travel Notes | Rick Wu | Travel Rick", library:"Article Library — 1,062 works | Rick Wu | Travel Rick", books:"Commercial Publishing · My Bookshelf | Rick Wu | Travel Rick", lexie:"CoWrite30 · Dream Writers | Travel Rick", gongyi:"Into Rural Taiwan · CoWrite30 Learning Network | Travel Rick", podcast:"Voices of CoWrite30 Podcast | Rick Wu (Meng-Lin Wu) | Travel Rick", wind30:"Wind30 Walking Tours, Hsinchu | Travel Rick", ted:"Speaking Invitations · TED | Rick Wu — 111 talks on innovation, education & careers | Travel Rick", links:"Find Me | Rick Wu — LinkedIn, Facebook, Email | Travel Rick" }
+        };
+        var currentView = "podcast";
+        function applyTitle() {
+          var t = (document.documentElement.lang === "en" ? TITLES.en : TITLES.zh)[currentView];
+          if (t) document.title = t;
+        }
+        var panels = Array.prototype.slice.call(document.querySelectorAll(".view-panel"));
+        var navLinks = Array.prototype.slice.call(document.querySelectorAll(".nav-link"));
+
+        // Collapsed nav on narrow screens: menu button + current-page label
+        var navEl = document.querySelector(".topnav");
+        var navToggle = document.getElementById("nav-toggle");
+        var navCurrent = document.getElementById("nav-current");
+        function setMenu(open) {
+          if (!navEl || !navToggle) return;
+          navEl.classList.toggle("open", open);
+          navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+        }
+        function updateNavCurrent(id) {
+          if (navCurrent) navCurrent.textContent = labels()[id] || "";
+        }
+        if (navEl) {
+          var onScroll = function () { navEl.classList.toggle("scrolled", window.scrollY > 8); };
+          window.addEventListener("scroll", onScroll, { passive: true });
+          onScroll();
+        }
+        if (navToggle) {
+          navToggle.addEventListener("click", function () {
+            setMenu(!navEl.classList.contains("open"));
+          });
+        }
+        document.addEventListener("keydown", function (ev) {
+          if (ev.key === "Escape") setMenu(false);
+        });
+
+        // Inject prev / home / next bar into every non-home panel
+        function panelNavHTML(id) {
+          var idx = ORDER.indexOf(id);
+          var prev = ORDER[idx - 1], next = ORDER[idx + 1];
+          var lab = labels();
+          var en = document.documentElement.lang === "en";
+          var html = "";
+          if (prev) html += '<a class="pn-btn" href="' + viewHref(prev) + '" data-view="' + prev + '"' + viewPageAttr(prev) + '>← ' + lab[prev] + '</a>';
+          else html += '<span></span>';
+          html += '<a class="pn-btn pn-home" href="https://travelrick.github.io/" data-root-view="home" data-view="home">' + (en ? "Back to home" : "回首頁") + '</a>';
+          if (next) html += '<a class="pn-btn primary" href="' + viewHref(next) + '" data-view="' + next + '"' + viewPageAttr(next) + '>' + lab[next] + ' →</a>';
+          else html += '<span></span>';
+          return html;
+        }
+        panels.forEach(function (panel) {
+          var id = panel.getAttribute("data-view");
+          if (!id || id === "home") return;
+          var nav = document.createElement("div");
+          nav.className = "panel-nav";
+          nav.setAttribute("aria-label", "分頁導覽");
+          nav.setAttribute("data-panel", id);
+          nav.innerHTML = panelNavHTML(id);
+          panel.appendChild(nav);
+        });
+        document.addEventListener("langchange", function () {
+          applyTitle();
+          updateNavCurrent(currentView);
+          var en = document.documentElement.lang === "en";
+          document.querySelectorAll(".panel-nav").forEach(function (nav) {
+            nav.setAttribute("aria-label", en ? "Section navigation" : "分頁導覽");
+            nav.innerHTML = panelNavHTML(nav.getAttribute("data-panel"));
+          });
+        });
+
+        function showView(id, updateHash) {
+          if (!document.querySelector('.view-panel[data-view="' + id + '"]')) return;
+          currentView = id; applyTitle();
+          panels.forEach(function (p) {
+            var on = p.getAttribute("data-view") === id;
+            p.classList.toggle("active", on);
+            if (on) p.querySelectorAll("img").forEach(function (img) {
+              if (img.loading === "lazy") img.loading = "eager";
+              if (img.decode) img.decode().catch(function () {});
+            });
+          });
+          navLinks.forEach(function (a) {
+            var on = a.getAttribute("data-view") === id;
+            a.classList.toggle("active", on);
+            if (on) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
+          });
+          updateNavCurrent(id);
+          // keep the active tab visible in the sticky bar when the nav is expanded
+          var activeLink = document.querySelector(".nav-link.active");
+          if (activeLink && activeLink.scrollIntoView && activeLink.offsetParent !== null) {
+            try { activeLink.scrollIntoView({ block: "nearest", inline: "center", behavior: "smooth" }); } catch (e) {}
+          }
+          if (updateHash !== false) {
+            var target = "#" + id;
+            if (window.location.hash !== target) {
+              try { history.pushState(null, "", target); } catch (e) { window.location.hash = id; }
+            }
+          }
+          window.scrollTo(0, 0);
+        }
+
+        // Intercept all in-site view links (top nav, hero CTAs, home cards, panel nav)
+        document.addEventListener("click", function (ev) {
+          var a = ev.target.closest ? ev.target.closest("a[href^='#']") : null;
+          if (!a) return;
+          var href = a.getAttribute("href") || "";
+          var id = href.slice(1);
+          if (ORDER.indexOf(id) === -1) return;
+          ev.preventDefault();
+          setMenu(false);
+          showView(id, true);
+        });
+
+        window.addEventListener("hashchange", function () {
+          var id = (window.location.hash || "#podcast").slice(1);
+          showView(id, false);
+        });
+        window.addEventListener("popstate", function () {
+          var id = (window.location.hash || "#podcast").slice(1);
+          showView(id, false);
+        });
+
+        var initial = (window.location.hash || "").slice(1);
+        showView("podcast", false);
+      })();
+    </script>
+
+    <script>
+      (function () {
+        var TITLE = { zh: document.title, en: "Voices of CoWrite30 Podcast | Rick Wu (Meng-Lin Wu) | Travel Rick" };
+        var metaDesc = document.querySelector('meta[name="description"]');
+        var DESC = {
+          zh: metaDesc ? metaDesc.getAttribute("content") : "",
+          en: "Voices of CoWrite30 Podcast: produced by the CoWrite30 team founded by Rick Wu (Meng-Lin Wu), interviewing writers, coaches and learners about writing education, reading and sustained accumulation."
+        };
+        var els = Array.prototype.slice.call(document.querySelectorAll("[data-en]"));
+        els.forEach(function (el) { el.setAttribute("data-zh", el.innerHTML); });
+        var imgs = Array.prototype.slice.call(document.querySelectorAll("[data-en-alt]"));
+        imgs.forEach(function (el) { el.setAttribute("data-zh-alt", el.getAttribute("alt") || ""); });
+        var phs = Array.prototype.slice.call(document.querySelectorAll("[data-en-placeholder]"));
+        phs.forEach(function (el) { el.setAttribute("data-zh-placeholder", el.getAttribute("placeholder") || ""); });
+        var ars = Array.prototype.slice.call(document.querySelectorAll("[data-en-aria]"));
+        ars.forEach(function (el) { el.setAttribute("data-zh-aria", el.getAttribute("aria-label") || ""); });
+        var btns = Array.prototype.slice.call(document.querySelectorAll(".lang-toggle button"));
+
+        function setLang(lang, updateUrl) {
+          var en = lang === "en";
+          document.documentElement.lang = en ? "en" : "zh-Hant";
+          els.forEach(function (el) {
+            try { el.innerHTML = el.getAttribute(en ? "data-en" : "data-zh"); } catch (e) {}
+          });
+          imgs.forEach(function (el) { el.setAttribute("alt", el.getAttribute(en ? "data-en-alt" : "data-zh-alt")); });
+          phs.forEach(function (el) { el.setAttribute("placeholder", el.getAttribute(en ? "data-en-placeholder" : "data-zh-placeholder")); });
+          ars.forEach(function (el) { el.setAttribute("aria-label", el.getAttribute(en ? "data-en-aria" : "data-zh-aria")); });
+          document.title = en ? TITLE.en : TITLE.zh;
+          if (metaDesc) metaDesc.setAttribute("content", en ? DESC.en : DESC.zh);
+          btns.forEach(function (b) { b.setAttribute("aria-pressed", b.getAttribute("data-lang") === lang ? "true" : "false"); });
+          if (updateUrl) {
+            try {
+              var url = new URL(window.location.href);
+              if (en) url.searchParams.set("lang", "en"); else url.searchParams.delete("lang");
+              history.replaceState(null, "", url.pathname + url.search + url.hash);
+            } catch (e) {}
+          }
+          document.dispatchEvent(new Event("langchange"));
+        }
+        btns.forEach(function (b) {
+          b.addEventListener("click", function () { setLang(b.getAttribute("data-lang"), true); });
+        });
+        // Honour ?lang=en (also &lang=en, #view?lang=en, any case). The head script
+        // already flagged it before paint; re-check here in case that flag is missing.
+        var initial = "zh";
+        try {
+          if (document.documentElement.getAttribute("data-lang-initial") === "en") initial = "en";
+          else {
+            var s = (window.location.search || "") + " " + (window.location.hash || "");
+            if (/[?&#]lang=en(?=$|[&#\s])/i.test(s)) initial = "en";
+          }
+        } catch (e) {}
+        if (initial === "en") {
+          if (document.readyState === "loading") {
+            document.addEventListener("DOMContentLoaded", function () { setLang("en", false); });
+          } else {
+            setLang("en", false);
+          }
+        }
+      })();
+    </script>
+<script>/* page-links-lang */(function(){function sync(){var en=document.documentElement.lang==="en";document.querySelectorAll("a[data-page]").forEach(function(a){var base="https://travelrick.github.io/"+a.getAttribute("data-page")+"/";a.setAttribute("href",en?base+"?lang=en":base);});}sync();document.addEventListener("langchange",sync);})();</script>
+<script>/* root-links-lang */(function(){function sync(){var en=document.documentElement.lang==="en";document.querySelectorAll("a[data-root-view]").forEach(function(a){var v=a.getAttribute("data-root-view");a.setAttribute("href","https://travelrick.github.io/"+(en?"?lang=en":"")+(v==="home"?"":"#"+v));});}sync();document.addEventListener("langchange",sync);})();</script>
+</body>
+</html>
