@@ -2,7 +2,7 @@
 
 > 吳孟霖（Rick Wu）是聯發科工程師、作家與樂寫公益學習網創辦人，演講主題涵蓋創新與累積、寫作與教育創新、職涯與跨界成長。AI 時代下，最難的不是開始，而是持續累積。
 
-Rick Wu (Meng-Lin Wu) is a MediaTek engineer, writer, and founder of the CoWrite30 Public-Benefit Learning Network in Taiwan. He speaks on innovation & accumulation, writing & education innovation, and cross-disciplinary careers. TEDxTKU speaker; 111 talks (2005–2025); 1,214 articles; seven books (three solo, four co-created with the CoWrite30 team).
+Rick Wu (Meng-Lin Wu) is a MediaTek engineer, writer, and founder of the CoWrite30 Public-Benefit Learning Network in Taiwan. He speaks on innovation & accumulation, writing & education innovation, and cross-disciplinary careers. TEDxTKU speaker; 111 talks (2005–2025); 1,062 articles; seven books (three solo, four co-created with the CoWrite30 team).
 
 ## 重要頁面 Important pages
 
@@ -11,7 +11,12 @@ Rick Wu (Meng-Lin Wu) is a MediaTek engineer, writer, and founder of the CoWrite
 - [走進偏鄉・樂寫公益學習網](https://travelrick.github.io/public-benefit/): 20 所偏鄉合作學校、近 1,000 名孩子的寫作教育，2025 年程有威教育科技獎金獎。Rural writing education serving 20 schools.
 - [樂寫・圓夢寫手](https://travelrick.github.io/cowrite/): 2016 年起的寫作教育與共同創作社群 CoWrite30。Writing education community since 2016.
 - [商業出版・我的書架](https://travelrick.github.io/books/): 個人著作三本與樂寫團隊共創《樂遊台灣》系列四本。Three solo books plus the four-volume Joyful Travels: Taiwan series.
-- [首頁](https://travelrick.github.io/): 文章總庫 1,214 篇、瘋城走讀、旅行紀事、樂寫之聲 Podcast。Home, with the 1,214-article library.
+- [文章總庫](https://travelrick.github.io/articles/): 1,062 篇作品，個人創作 493 篇、團隊共創 569 篇，可搜尋篩選。Article library of 1,062 works.
+- [瘋城走讀](https://travelrick.github.io/wind30/): 2010 年起的新竹文化走讀導覽，舊城區、將軍村、北埔。Wind30 cultural walking tours in Hsinchu since 2010.
+- [旅行紀事](https://travelrick.github.io/travel/): 2003 年起的國外旅行照片與體驗紀錄。Overseas travel notes and photos since 2003.
+- [樂寫之聲 Podcast](https://travelrick.github.io/podcast/): 樂寫團隊的聲音節目，談寫作教育與累積。Voices of CoWrite30 podcast.
+- [找到我](https://travelrick.github.io/contact/): 演講邀約與合作聯絡方式。Contact and speaking invitations.
+- [首頁](https://travelrick.github.io/): AI 時代下，最難的不是開始，而是持續累積。Home.
 
 ## 聯絡 Contact
 
